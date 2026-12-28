@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T12:13:44.320Z",
+  "updatedAt": "2026-12-28T17:18:56.908Z",
   "themes": [
-    {
-      "id": "natal",
-      "name": {
-        "pt": "Natal",
-        "en": "Christmas",
-        "es": "Navidad"
-      },
-      "order": 1
-    },
     {
       "id": "ano-novo",
       "name": {
@@ -18,7 +9,7 @@
         "en": "New Year",
         "es": "Año Nuevo"
       },
-      "order": 2
+      "order": 0
     },
     {
       "id": "gatos",
@@ -27,7 +18,7 @@
         "en": "Cats",
         "es": "Gatos"
       },
-      "order": 3
+      "order": 1
     },
     {
       "id": "memes",
@@ -36,7 +27,7 @@
         "en": "Memes",
         "es": "Memes"
       },
-      "order": 4
+      "order": 5
     },
     {
       "id": "harry-potter",
@@ -45,7 +36,25 @@
         "en": "Harry Potter",
         "es": "Harry Potter"
       },
-      "order": 5
+      "order": 2
+    },
+    {
+      "id": "bom-dia",
+      "name": {
+        "pt": "Bom dia",
+        "en": "Good morning",
+        "es": "Buenos días"
+      },
+      "order": 4
+    },
+    {
+      "id": "k-pop",
+      "name": {
+        "pt": "K-pop",
+        "en": "K-pop",
+        "es": "K-pop"
+      },
+      "order": 3
     }
   ],
   "stickers": [
@@ -537,31 +546,6 @@
       }
     },
     {
-      "id": "518631437640",
-      "theme": "harry-potter",
-      "name": "Harry Potter surpreso",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-26T12:00:23.744Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/518631437640.webp",
-          "sha256": "2042cda95a0d42f383083a3c6d66892a368e213e3682514ea351cfc2246f9579",
-          "bytes": 24730
-        },
-        "audio": {
-          "path": "v1/a/518631437640.ogg",
-          "sha256": "1360ecc54d87869fc06162c1bf70d5659f3d7411007fd5c74ad99b7ebf67ce92",
-          "bytes": 49170
-        },
-        "thumb": {
-          "path": "v1/t/518631437640.webp",
-          "sha256": "bf42b8fd517f86ad507e7e03465fe244ca0893df1f4a500f0300902383b1c426",
-          "bytes": 2130
-        }
-      }
-    },
-    {
       "id": "9923036b5e62",
       "theme": "harry-potter",
       "name": "A murta que geme",
@@ -583,231 +567,6 @@
           "path": "v1/t/9923036b5e62.webp",
           "sha256": "031eb639bcf5d286667480a28186cabd4fd5337da885713c1ec9392febf7aebe",
           "bytes": 786
-        }
-      }
-    },
-    {
-      "id": "2e50a25f0bb4",
-      "theme": "gatos",
-      "name": "gato-no-alto",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:41:33.718Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/2e50a25f0bb4.webp",
-          "sha256": "d2e2f0fedb170bb1a9e46558911d6b4a2d8555bf65de72bb2b7367d4d1527ec6",
-          "bytes": 186758
-        },
-        "audio": {
-          "path": "v1/a/2e50a25f0bb4.ogg",
-          "sha256": "3e2581510e3bde5c3dab9c8f1237c4a0cc4e6cab56fcb1e8e80c87bf201fd84b",
-          "bytes": 24265
-        },
-        "thumb": {
-          "path": "v1/t/2e50a25f0bb4.webp",
-          "sha256": "d0b83b91e65a8f92eb54accb820a99e54f8955db6b2f4aedb86e28fb908b5d21",
-          "bytes": 510
-        }
-      }
-    },
-    {
-      "id": "4de963d7fd72",
-      "theme": "gatos",
-      "name": "gato-e-pombo",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:41:33.718Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/4de963d7fd72.webp",
-          "sha256": "2332916a4c12476b67852d52af95c89f6a31c5972093d6dd9d9c330a4d37d92f",
-          "bytes": 269978
-        },
-        "audio": {
-          "path": "v1/a/4de963d7fd72.ogg",
-          "sha256": "6f6388da3867812c6412ccfe070248bf2004ce99ae164687d92b44d4d9b1e7f8",
-          "bytes": 36577
-        },
-        "thumb": {
-          "path": "v1/t/4de963d7fd72.webp",
-          "sha256": "ef77cf288242b663d126dc92f8495d78bad9829d268ca69b29b885fb5de655b8",
-          "bytes": 1704
-        }
-      }
-    },
-    {
-      "id": "7ece02188590",
-      "theme": "gatos",
-      "name": "gato-mr-kitty",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:41:33.718Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/7ece02188590.webp",
-          "sha256": "7f6297e089022e12cfd540247ef88df3371612159b96a22e6c73d2d753d639fc",
-          "bytes": 440846
-        },
-        "audio": {
-          "path": "v1/a/7ece02188590.ogg",
-          "sha256": "a2a35974e2b91418a511e7947c7176802f19679a31b987e811cb210572ba1b7e",
-          "bytes": 34797
-        },
-        "thumb": {
-          "path": "v1/t/7ece02188590.webp",
-          "sha256": "0f223fddc47dfd11e008740a709c647c8620eebcc6b4fb077592cf69e45d8b4e",
-          "bytes": 1178
-        }
-      }
-    },
-    {
-      "id": "972c66c80a64",
-      "theme": "gatos",
-      "name": "gato-espiado",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:41:33.718Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/972c66c80a64.webp",
-          "sha256": "d87030b9c5e7fa103496096193fef8a7f8fe8702bf3810f31848f6432fbcd1e2",
-          "bytes": 491584
-        },
-        "audio": {
-          "path": "v1/a/972c66c80a64.ogg",
-          "sha256": "49109ee3af7c6d4c4debee057472f81f4fc62c3fb139e490d159aba5b9105494",
-          "bytes": 29508
-        },
-        "thumb": {
-          "path": "v1/t/972c66c80a64.webp",
-          "sha256": "5e83c7dfa3e3496a70a87c00452917da22fffcf9f51c6068b0513074d1dc8083",
-          "bytes": 1994
-        }
-      }
-    },
-    {
-      "id": "a26b3af39981",
-      "theme": "gatos",
-      "name": "gato-susto",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:41:33.718Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/a26b3af39981.webp",
-          "sha256": "793409fe7627f3f7611036bc88bf415ee9cd85c17f15730e9386743cbde5117c",
-          "bytes": 438532
-        },
-        "audio": {
-          "path": "v1/a/a26b3af39981.ogg",
-          "sha256": "7d1bb30e20654c0eb46e89829a0cc16889a8fc0c03ab120e02151e943e93fb48",
-          "bytes": 38839
-        },
-        "thumb": {
-          "path": "v1/t/a26b3af39981.webp",
-          "sha256": "11a682fbd1190f779d3bfaa0dcb8ab394527db4e5f12495138fb51896e7d1c00",
-          "bytes": 1156
-        }
-      }
-    },
-    {
-      "id": "c466b13bf2c0",
-      "theme": "gatos",
-      "name": "gato-de-rua",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:41:33.718Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/c466b13bf2c0.webp",
-          "sha256": "38ed70e8067633c453034928c15080f45fcaca0cc09e2d6bb3e7092b963c5696",
-          "bytes": 371436
-        },
-        "audio": {
-          "path": "v1/a/c466b13bf2c0.ogg",
-          "sha256": "172cd5dc3875543d97027f9edbd20557bffba671d76c9e6c6e58fa587e5a82bf",
-          "bytes": 33618
-        },
-        "thumb": {
-          "path": "v1/t/c466b13bf2c0.webp",
-          "sha256": "4be22c8ed5a7bde30bf54db8ade2ca3a0030c7f28f1cbf83f1ead1c1bfdabc2e",
-          "bytes": 2240
-        }
-      }
-    },
-    {
-      "id": "01d53c151357",
-      "theme": "natal",
-      "name": "Natal 10",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/01d53c151357.webp",
-          "sha256": "d3509a49090e1466ae786a32ec42a0a4960cdb93a0e86dae373a8ddb34215096",
-          "bytes": 239438
-        },
-        "audio": {
-          "path": "v1/a/01d53c151357.ogg",
-          "sha256": "0dec489c06ee83778094765150331c8fff93f1ceb2405ef68870b366badee033",
-          "bytes": 26893
-        },
-        "thumb": {
-          "path": "v1/t/01d53c151357.webp",
-          "sha256": "1239f7558bed6f6e18fbbd71dc44a155b9c93d8b40e662aef005c991481a37d7",
-          "bytes": 1174
-        }
-      }
-    },
-    {
-      "id": "033e07d61da8",
-      "theme": "natal",
-      "name": "Natal 19",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/033e07d61da8.webp",
-          "sha256": "16f69961e8cbc1a67b62a9f5307a28a361d616253bf05978aba7db02b12556a8",
-          "bytes": 21622
-        },
-        "audio": {
-          "path": "v1/a/033e07d61da8.ogg",
-          "sha256": "a8433f3afec6a4dc7e49c6fb254b6dc3eccdc1c42580357227809817d711735d",
-          "bytes": 22382
-        },
-        "thumb": {
-          "path": "v1/t/033e07d61da8.webp",
-          "sha256": "826467f4e7129d3633a10e075818cbe9d1f75c88f00ab81a679db95049dc45ec",
-          "bytes": 2678
-        }
-      }
-    },
-    {
-      "id": "04f2339bc4c4",
-      "theme": "natal",
-      "name": "Natal 08",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/04f2339bc4c4.webp",
-          "sha256": "fdf6f9ef1e3b9c96e2ccf2dfe2d22fc574274d8d6c64ad8d89c7ea4a77570208",
-          "bytes": 426070
-        },
-        "audio": {
-          "path": "v1/a/04f2339bc4c4.ogg",
-          "sha256": "c82945da43517db0cac1353b6b97c1a4d28eb8520f93bddb674d3c2d4606029b",
-          "bytes": 47328
-        },
-        "thumb": {
-          "path": "v1/t/04f2339bc4c4.webp",
-          "sha256": "b674e6a3fdda8fa3eb3354eeacd3245e33f870888a92dd7850271d52d301ed11",
-          "bytes": 2416
         }
       }
     },
@@ -908,31 +667,6 @@
           "path": "v1/t/080206981e73.webp",
           "sha256": "689aa55f5d1ccc62d33a6f4b4c34af022be38d56f2ff1978d5ce12a135d5764e",
           "bytes": 2406
-        }
-      }
-    },
-    {
-      "id": "0a3b2dd117de",
-      "theme": "natal",
-      "name": "Natal 02",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/0a3b2dd117de.webp",
-          "sha256": "f2a4fb9e82d77e1889f29667fdd6aaffcdcf3a09b1a81530ec56cbf09feaf5f1",
-          "bytes": 487832
-        },
-        "audio": {
-          "path": "v1/a/0a3b2dd117de.ogg",
-          "sha256": "e399b2a3369a2484126d27e1d4f5d824c87d5d631597b82aac78341fd524d930",
-          "bytes": 40130
-        },
-        "thumb": {
-          "path": "v1/t/0a3b2dd117de.webp",
-          "sha256": "72b40e0e76562b37be16ae5ab2e5ff4e04825e9a4b09957fdd03f60cf81ad713",
-          "bytes": 1058
         }
       }
     },
@@ -1237,56 +971,6 @@
       }
     },
     {
-      "id": "2ca07e355b1b",
-      "theme": "natal",
-      "name": "Natal 27",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/2ca07e355b1b.webp",
-          "sha256": "01352981b47331f86f0adb64424fd794861f6c60f63ddc043e05230175584bb8",
-          "bytes": 49408
-        },
-        "audio": {
-          "path": "v1/a/2ca07e355b1b.ogg",
-          "sha256": "5a9c964cd1c3191733492d0a1aeec94a811e9aa246e406a2b0dc324d4a89cb30",
-          "bytes": 23049
-        },
-        "thumb": {
-          "path": "v1/t/2ca07e355b1b.webp",
-          "sha256": "65953a1d37c9685c7c555ccbea2b12716073253297155340cf8feec585959791",
-          "bytes": 3890
-        }
-      }
-    },
-    {
-      "id": "2f56f74c5674",
-      "theme": "natal",
-      "name": "Natal 32",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/2f56f74c5674.webp",
-          "sha256": "2f34e5f7d0a9e2d017c905c05f84382aa2ac73f89c40af96f4dbf641f140b833",
-          "bytes": 24360
-        },
-        "audio": {
-          "path": "v1/a/2f56f74c5674.ogg",
-          "sha256": "9405479d45ea654530d1a5a7d4a594db0b4cb0b495552fee4a5c41167c7c03bc",
-          "bytes": 23759
-        },
-        "thumb": {
-          "path": "v1/t/2f56f74c5674.webp",
-          "sha256": "87003909aa3e7c507f6ceae7c6426194cd2b412e2905e71ed5652219c06e8915",
-          "bytes": 2724
-        }
-      }
-    },
-    {
       "id": "344d5a3f0dfb",
       "theme": "memes",
       "name": "Memes 16",
@@ -1333,31 +1017,6 @@
           "path": "v1/t/37f53194e00c.webp",
           "sha256": "d37fdf6a3cf3cf9b23a82333b11b0f8c0ba9805801aa39064aa70870aaaba679",
           "bytes": 766
-        }
-      }
-    },
-    {
-      "id": "386fd01cea45",
-      "theme": "natal",
-      "name": "Natal 16",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/386fd01cea45.webp",
-          "sha256": "6d9e2c8686b99bcbabadd77618f5cdb85ad67d31065ef8caf3219952a54a5b02",
-          "bytes": 435188
-        },
-        "audio": {
-          "path": "v1/a/386fd01cea45.ogg",
-          "sha256": "be8325b3b6a675e2751374d05b2e6514c04825bfcf7e26fffda7297fc4f37905",
-          "bytes": 42565
-        },
-        "thumb": {
-          "path": "v1/t/386fd01cea45.webp",
-          "sha256": "2d71609d755d898993104285b6a7c4f89241954a777c992b0b42b00effa62a56",
-          "bytes": 1944
         }
       }
     },
@@ -1431,31 +1090,6 @@
         },
         "thumb": {
           "path": "v1/t/3d403c74cb8f.webp",
-          "sha256": "045a4ca3a3364557eacc279534be349d5873c9f392dfc39c3c04b9b8f29c5350",
-          "bytes": 2442
-        }
-      }
-    },
-    {
-      "id": "406735021b63",
-      "theme": "gatos",
-      "name": "Gatos 01",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/406735021b63.webp",
-          "sha256": "c2940b064457f12ae92962355d99f34d841daa347683dd25777db29d6ebed6a3",
-          "bytes": 387746
-        },
-        "audio": {
-          "path": "v1/a/406735021b63.ogg",
-          "sha256": "4b1745e3fccfc7ea757befb51d8404f07e14281bd369e69b2c6c9a7c27affbab",
-          "bytes": 34570
-        },
-        "thumb": {
-          "path": "v1/t/406735021b63.webp",
           "sha256": "045a4ca3a3364557eacc279534be349d5873c9f392dfc39c3c04b9b8f29c5350",
           "bytes": 2442
         }
@@ -1537,56 +1171,6 @@
       }
     },
     {
-      "id": "46ba3ab3c115",
-      "theme": "natal",
-      "name": "Natal 15",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/46ba3ab3c115.webp",
-          "sha256": "c2e0f02318d14b9767b46329903bab42ab2f5a40e514b4d9245d11232e72fb9e",
-          "bytes": 131524
-        },
-        "audio": {
-          "path": "v1/a/46ba3ab3c115.ogg",
-          "sha256": "c9db4f0fe981b2f402e446a0912eb05d1063f2367a0ff1a85af9cb132c35278b",
-          "bytes": 9448
-        },
-        "thumb": {
-          "path": "v1/t/46ba3ab3c115.webp",
-          "sha256": "a067762ad2d8e9d4bedd6e656ed6ea3405d55dbb12bc315f28490d4c24eba1f9",
-          "bytes": 1546
-        }
-      }
-    },
-    {
-      "id": "4a30ea583ec7",
-      "theme": "natal",
-      "name": "Natal 13",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/4a30ea583ec7.webp",
-          "sha256": "0d34984dcdf3656ff06b62a3292d78a6826d2d735e94c8caa635a2a11bc80fb2",
-          "bytes": 431328
-        },
-        "audio": {
-          "path": "v1/a/4a30ea583ec7.ogg",
-          "sha256": "4d650e95f1f371f3220a32d281aa0619dc8ec81838fef243c19933604bfe50c8",
-          "bytes": 42780
-        },
-        "thumb": {
-          "path": "v1/t/4a30ea583ec7.webp",
-          "sha256": "3cf2629f18cf9e3c99817752f125d8fc7efca06060963710e9830e12c562ac18",
-          "bytes": 1526
-        }
-      }
-    },
-    {
       "id": "4caa4ddab318",
       "theme": "ano-novo",
       "name": "Ano novo 02",
@@ -1662,31 +1246,6 @@
       }
     },
     {
-      "id": "52c945dc0cce",
-      "theme": "natal",
-      "name": "Natal 07",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/52c945dc0cce.webp",
-          "sha256": "ee298359c1299c0850bf4866f3f33658d27a75df75bc9a0f29d1bedf9f9e870e",
-          "bytes": 469072
-        },
-        "audio": {
-          "path": "v1/a/52c945dc0cce.ogg",
-          "sha256": "18b2203d94c6787046d121204b8ff028ed5f642ccb8a8f2fb0533e6f243f69ba",
-          "bytes": 41977
-        },
-        "thumb": {
-          "path": "v1/t/52c945dc0cce.webp",
-          "sha256": "51223ce3c4ea6708b7cfe266fc756228b06aa6e2dbe7d5b3e4c75df94cddf7d1",
-          "bytes": 2388
-        }
-      }
-    },
-    {
       "id": "53328dd78a78",
       "theme": "memes",
       "name": "Memes 14",
@@ -1708,81 +1267,6 @@
           "path": "v1/t/53328dd78a78.webp",
           "sha256": "7b813f369a05143fe2c789d800604265079b60b80549c299e5afe64a74f1627c",
           "bytes": 1480
-        }
-      }
-    },
-    {
-      "id": "56b4e03a9a2f",
-      "theme": "natal",
-      "name": "Natal 29",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/56b4e03a9a2f.webp",
-          "sha256": "7fc778c57b8c725e1132d954b8b7cd5585a0370d2ab413ac56ab29d607a7d86e",
-          "bytes": 25516
-        },
-        "audio": {
-          "path": "v1/a/56b4e03a9a2f.ogg",
-          "sha256": "4aaba7d4da9342b47a576d1235e40568a069957e3be4d0fb7172464ec8a27c49",
-          "bytes": 21437
-        },
-        "thumb": {
-          "path": "v1/t/56b4e03a9a2f.webp",
-          "sha256": "56494effb0d902effdd969c9acb930fa5a4f824bc3e4789774c01838556e08ec",
-          "bytes": 2680
-        }
-      }
-    },
-    {
-      "id": "57c6b5fba1f3",
-      "theme": "natal",
-      "name": "Natal 05",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/57c6b5fba1f3.webp",
-          "sha256": "6195d5cf00ea057b7917374ff82f7f32b2b8b3418c0dfd6bcd7fe150e7adc1d4",
-          "bytes": 317576
-        },
-        "audio": {
-          "path": "v1/a/57c6b5fba1f3.ogg",
-          "sha256": "0922ba5fe2dd17a0e1469b4c6a98015e11acf366221784a7d06ad8c584673b25",
-          "bytes": 44469
-        },
-        "thumb": {
-          "path": "v1/t/57c6b5fba1f3.webp",
-          "sha256": "a2fb845c08ea0a7bd28abc87d8e1a9fee5ee3b8ac466bcd92200f4223df11681",
-          "bytes": 2738
-        }
-      }
-    },
-    {
-      "id": "581030429673",
-      "theme": "natal",
-      "name": "Natal 18",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/581030429673.webp",
-          "sha256": "21ec8675a62a6d8af86381f0f08ca1f786c6eba48ab442ce0a8cabb9fa9f5ca9",
-          "bytes": 275632
-        },
-        "audio": {
-          "path": "v1/a/581030429673.ogg",
-          "sha256": "83e83fd60026f64ec6740551aa8cb6297681753fd46f42c8c327b069ce7ecb38",
-          "bytes": 41805
-        },
-        "thumb": {
-          "path": "v1/t/581030429673.webp",
-          "sha256": "823261248474871e587c673876ea0113d04c0c4004c62cdd08c0c3d2f4b29dc2",
-          "bytes": 1146
         }
       }
     },
@@ -1837,31 +1321,6 @@
       }
     },
     {
-      "id": "58d7a833ff81",
-      "theme": "natal",
-      "name": "Natal 01",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/58d7a833ff81.webp",
-          "sha256": "1a0dbd7a21f66d390f39abb9d35c79417c87365be4ffa25b8d22703fb63463ec",
-          "bytes": 405646
-        },
-        "audio": {
-          "path": "v1/a/58d7a833ff81.ogg",
-          "sha256": "809bc1da6943328387a7b596b011bafe5f67f9b6b0adb2e1d41bc604c350ccb7",
-          "bytes": 24321
-        },
-        "thumb": {
-          "path": "v1/t/58d7a833ff81.webp",
-          "sha256": "4f47dbe4c2b0f30720bd2b656cfce679d88f62ba944ea87f52f22bfc6d6649e1",
-          "bytes": 2492
-        }
-      }
-    },
-    {
       "id": "5ae14647910a",
       "theme": "gatos",
       "name": "Gatos 08",
@@ -1883,31 +1342,6 @@
           "path": "v1/t/5ae14647910a.webp",
           "sha256": "ba5147d9aecd7510369e7cd2d1254ed3253ff9bb0bb1e02c1a7cdc6370099d39",
           "bytes": 2320
-        }
-      }
-    },
-    {
-      "id": "5c5d67e76211",
-      "theme": "natal",
-      "name": "Natal 22",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/5c5d67e76211.webp",
-          "sha256": "820000a268f4978ffde691d69023a5f1b1c8fd303e8b5282819f6fe4e1a79102",
-          "bytes": 25538
-        },
-        "audio": {
-          "path": "v1/a/5c5d67e76211.ogg",
-          "sha256": "b2a9b76da85328a2cbcfb8ca319f1c2e7eb2a99299d2ee684e7d8d48f5e0b064",
-          "bytes": 21090
-        },
-        "thumb": {
-          "path": "v1/t/5c5d67e76211.webp",
-          "sha256": "5f948ca39977263bf4c7205e61677e65a171e867292bdc60c357b957c1997a45",
-          "bytes": 2590
         }
       }
     },
@@ -2062,31 +1496,6 @@
       }
     },
     {
-      "id": "6a8b1a89159e",
-      "theme": "natal",
-      "name": "Natal 21",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/6a8b1a89159e.webp",
-          "sha256": "37be9a152f9f8bc5d7ed41b869a44ad88b1eb2469205aeb99e43469279275a77",
-          "bytes": 25194
-        },
-        "audio": {
-          "path": "v1/a/6a8b1a89159e.ogg",
-          "sha256": "0e24f2e40552dc9f2791621c2bfa2dbb8eac53a822a141e61b787467b30b3fe7",
-          "bytes": 20616
-        },
-        "thumb": {
-          "path": "v1/t/6a8b1a89159e.webp",
-          "sha256": "ea786c4e223b82211dcf14c7487bc249e3db9f1e61fba0c8e162c99a0197da81",
-          "bytes": 3186
-        }
-      }
-    },
-    {
       "id": "6e938ad2c668",
       "theme": "memes",
       "name": "Memes 27",
@@ -2108,81 +1517,6 @@
           "path": "v1/t/6e938ad2c668.webp",
           "sha256": "2adef8f7dabd37e6dc42d8158f99478c5dacabc40027501481c30c0df6faaea1",
           "bytes": 1168
-        }
-      }
-    },
-    {
-      "id": "6f1843838a4f",
-      "theme": "natal",
-      "name": "Natal 04",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/6f1843838a4f.webp",
-          "sha256": "6d9e2c8686b99bcbabadd77618f5cdb85ad67d31065ef8caf3219952a54a5b02",
-          "bytes": 435188
-        },
-        "audio": {
-          "path": "v1/a/6f1843838a4f.ogg",
-          "sha256": "be8325b3b6a675e2751374d05b2e6514c04825bfcf7e26fffda7297fc4f37905",
-          "bytes": 42565
-        },
-        "thumb": {
-          "path": "v1/t/6f1843838a4f.webp",
-          "sha256": "2d71609d755d898993104285b6a7c4f89241954a777c992b0b42b00effa62a56",
-          "bytes": 1944
-        }
-      }
-    },
-    {
-      "id": "7284aad7e9c1",
-      "theme": "natal",
-      "name": "Natal 23",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/7284aad7e9c1.webp",
-          "sha256": "d1b9a5025e69a1f6c7d781ca04241ecdc6817b845ebf96d456b1528e3c7d9d98",
-          "bytes": 26190
-        },
-        "audio": {
-          "path": "v1/a/7284aad7e9c1.ogg",
-          "sha256": "68122926c933cf48de9002561773f6acbd92aab1c142ed42e289d6b35302955a",
-          "bytes": 23825
-        },
-        "thumb": {
-          "path": "v1/t/7284aad7e9c1.webp",
-          "sha256": "d44a99f76928889b9fc4abb1e341277814b031bba9faf9e1cd60dc14a8a19fe4",
-          "bytes": 2842
-        }
-      }
-    },
-    {
-      "id": "73339d510a1d",
-      "theme": "natal",
-      "name": "Natal 12",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/73339d510a1d.webp",
-          "sha256": "5dffbbd0632f0453ab8f95a01975016694151e65910fc38b3c778afc22f0dfc6",
-          "bytes": 430046
-        },
-        "audio": {
-          "path": "v1/a/73339d510a1d.ogg",
-          "sha256": "e187fa011e95053a15781c988e1d70102cdc220422d2b75c418d141fd2f4fb08",
-          "bytes": 29432
-        },
-        "thumb": {
-          "path": "v1/t/73339d510a1d.webp",
-          "sha256": "0b509847ed34e9df72a1503b45f77a41dbb19c3ffe9fdbaf21497b9f4781aafe",
-          "bytes": 1588
         }
       }
     },
@@ -2262,31 +1596,6 @@
       }
     },
     {
-      "id": "84e2c94e7a39",
-      "theme": "natal",
-      "name": "Natal 17",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/84e2c94e7a39.webp",
-          "sha256": "cb758971ea25b4131199093ca30e50015678797eacbb75602450cf69536cf5c5",
-          "bytes": 476956
-        },
-        "audio": {
-          "path": "v1/a/84e2c94e7a39.ogg",
-          "sha256": "3a2b08c95ad7420698c6d09d598d3536fcf0794ba1dcb57779d0d6c999aa8992",
-          "bytes": 24120
-        },
-        "thumb": {
-          "path": "v1/t/84e2c94e7a39.webp",
-          "sha256": "33afe3844d1485d5511b54bb1f94461a215766ae62e0f4be134c1dbc1e196886",
-          "bytes": 2640
-        }
-      }
-    },
-    {
       "id": "85a07ff2de37",
       "theme": "memes",
       "name": "Memes 38",
@@ -2337,31 +1646,6 @@
       }
     },
     {
-      "id": "881e1a48c022",
-      "theme": "natal",
-      "name": "Natal 31",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/881e1a48c022.webp",
-          "sha256": "af3475f80f0643e3c3eaebd5e8ae07d6f80b2fc0c145b44a65f3ef9cdd481337",
-          "bytes": 32958
-        },
-        "audio": {
-          "path": "v1/a/881e1a48c022.ogg",
-          "sha256": "d1a2197d9594e6d8f6be7f629784959518e7a6462981af3b61408d3547094b03",
-          "bytes": 19443
-        },
-        "thumb": {
-          "path": "v1/t/881e1a48c022.webp",
-          "sha256": "f929f52bd98a5403ed867f303fd8743fb3218fdd726e3c571ba45c1cfb44f847",
-          "bytes": 3268
-        }
-      }
-    },
-    {
       "id": "8879b3345693",
       "theme": "ano-novo",
       "name": "Ano novo 11",
@@ -2387,31 +1671,6 @@
       }
     },
     {
-      "id": "8b61fa3e4398",
-      "theme": "natal",
-      "name": "Natal 25",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/8b61fa3e4398.webp",
-          "sha256": "965cb7ff4ab912f566c8b007e6b68a92e93d4f82e15761d58ba82c3ff78caabf",
-          "bytes": 33714
-        },
-        "audio": {
-          "path": "v1/a/8b61fa3e4398.ogg",
-          "sha256": "66f2b509fc542bdac11358b93a23fcb3fa5ae44da28c849db816acad2586acf2",
-          "bytes": 21845
-        },
-        "thumb": {
-          "path": "v1/t/8b61fa3e4398.webp",
-          "sha256": "8f15d025f2a186308f7c5f7977530d8549d9e967cc257d3b2d63eac8de845f62",
-          "bytes": 3226
-        }
-      }
-    },
-    {
       "id": "8dbef3163001",
       "theme": "memes",
       "name": "Memes 31",
@@ -2433,31 +1692,6 @@
           "path": "v1/t/8dbef3163001.webp",
           "sha256": "187c180c86dd0d4663449e4c120b87ab2a0b346ca7a2cea46104676fa25853a7",
           "bytes": 1422
-        }
-      }
-    },
-    {
-      "id": "8df40de0e549",
-      "theme": "natal",
-      "name": "Natal 20",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/8df40de0e549.webp",
-          "sha256": "58e0edba79a084901b6ca9d77e741eb38fdd41ea468e2826d9861c669837cef3",
-          "bytes": 27228
-        },
-        "audio": {
-          "path": "v1/a/8df40de0e549.ogg",
-          "sha256": "9c2f2fe5c815f4786e3fe8b3819e35648784a824f1f633901fe36c0730ad8f4a",
-          "bytes": 25246
-        },
-        "thumb": {
-          "path": "v1/t/8df40de0e549.webp",
-          "sha256": "c2844e23ec4fa9d531c184b6835931bd531d0e81f4862af1e572faca52a2d0b8",
-          "bytes": 2936
         }
       }
     },
@@ -2512,31 +1746,6 @@
       }
     },
     {
-      "id": "937cd22b7690",
-      "theme": "natal",
-      "name": "Natal 14",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/937cd22b7690.webp",
-          "sha256": "33ca80c3a884a1bc5d9983ac75acc6ab64eb8fedc1302f5e74357393280bdbf8",
-          "bytes": 422522
-        },
-        "audio": {
-          "path": "v1/a/937cd22b7690.ogg",
-          "sha256": "67d2f001e114d1d64b0528c126f701c6587c9e65bc30989d9ab020c555e96b21",
-          "bytes": 29238
-        },
-        "thumb": {
-          "path": "v1/t/937cd22b7690.webp",
-          "sha256": "dced87ef1a5ca89b035745a3e953dd37bf336b54ed0bcb7cbecd4845f20c3fb0",
-          "bytes": 1886
-        }
-      }
-    },
-    {
       "id": "93bf65e64993",
       "theme": "ano-novo",
       "name": "Ano novo 12",
@@ -2558,31 +1767,6 @@
           "path": "v1/t/93bf65e64993.webp",
           "sha256": "fefd8aaf8c52fa519a624bd61e26b560ae88b6395688133fafeda238eff9faa7",
           "bytes": 3566
-        }
-      }
-    },
-    {
-      "id": "94454217bd84",
-      "theme": "natal",
-      "name": "Natal 28",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/94454217bd84.webp",
-          "sha256": "dbffd5f852bd4e1034eb56c7d4894d7dac7ef32f41eab15220241a2af3baa9f3",
-          "bytes": 39828
-        },
-        "audio": {
-          "path": "v1/a/94454217bd84.ogg",
-          "sha256": "9de770029c1ad2df2ba6ef93b109b85b00f68b194b1db0f910d94d18ba577316",
-          "bytes": 23443
-        },
-        "thumb": {
-          "path": "v1/t/94454217bd84.webp",
-          "sha256": "c06c4b256de13747408f6a8cfec3f6a0f7100269e8b362802fd33776bd895813",
-          "bytes": 3710
         }
       }
     },
@@ -2787,56 +1971,6 @@
       }
     },
     {
-      "id": "a5a28717a386",
-      "theme": "natal",
-      "name": "Natal 09",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/a5a28717a386.webp",
-          "sha256": "a9bf641a88c6192c60083e8674cf8f8bf86d2016f014a3e916934db890130b62",
-          "bytes": 423278
-        },
-        "audio": {
-          "path": "v1/a/a5a28717a386.ogg",
-          "sha256": "adb88d4909bd36eb596b630028e27c27b70f6a9aab122fbe6df3499e4a380188",
-          "bytes": 39134
-        },
-        "thumb": {
-          "path": "v1/t/a5a28717a386.webp",
-          "sha256": "434ba31d17ad17aa776b22d8de3353cdd4983395f1743fc1de18ac7d7454e920",
-          "bytes": 2566
-        }
-      }
-    },
-    {
-      "id": "a79c82a04435",
-      "theme": "natal",
-      "name": "Natal 03",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/a79c82a04435.webp",
-          "sha256": "de1c5a7f7eb9835b76f09fa64eac8f833d5c1e7858d740acd96bbd58e4fb8a8c",
-          "bytes": 446430
-        },
-        "audio": {
-          "path": "v1/a/a79c82a04435.ogg",
-          "sha256": "41008ba8929590f678770923d363de2e45ffa22ef0bf7c8dc308a8ed2902fffb",
-          "bytes": 25092
-        },
-        "thumb": {
-          "path": "v1/t/a79c82a04435.webp",
-          "sha256": "ee1f3b2e86ed44025b52df2d5cfc950c234b928ce5f86f7377b01d60d10734e4",
-          "bytes": 2836
-        }
-      }
-    },
-    {
       "id": "a866e2384cb2",
       "theme": "memes",
       "name": "Memes 05",
@@ -2987,31 +2121,6 @@
       }
     },
     {
-      "id": "b5786e76b5f2",
-      "theme": "natal",
-      "name": "Natal 30",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/b5786e76b5f2.webp",
-          "sha256": "0e06dadd098d9ac7db4ed87fb8ba110db4d291b663f88a03327685833b9c56d4",
-          "bytes": 22866
-        },
-        "audio": {
-          "path": "v1/a/b5786e76b5f2.ogg",
-          "sha256": "e8471da6861f4aa6d9683602bf94d69f483b5d4f682ae83bd9d8f37579e3da19",
-          "bytes": 20284
-        },
-        "thumb": {
-          "path": "v1/t/b5786e76b5f2.webp",
-          "sha256": "cdb0ab88f1ad2c808b7fd9779e1ca5c12dd19b0b6235bd9914c99133892b1af5",
-          "bytes": 2584
-        }
-      }
-    },
-    {
       "id": "b57d262ecbf6",
       "theme": "ano-novo",
       "name": "Ano novo 05",
@@ -3033,31 +2142,6 @@
           "path": "v1/t/b57d262ecbf6.webp",
           "sha256": "63c5d88cf24650b67b1015d7ac2def3af21e0826b06cb8c90551626337235bc1",
           "bytes": 3358
-        }
-      }
-    },
-    {
-      "id": "bb7e2e8c2871",
-      "theme": "natal",
-      "name": "Natal 06",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/bb7e2e8c2871.webp",
-          "sha256": "aa1ac44e8fa4cc517a3d7908229c0b61b085d2f6992abfd7efc9181138b5ebb7",
-          "bytes": 426408
-        },
-        "audio": {
-          "path": "v1/a/bb7e2e8c2871.ogg",
-          "sha256": "4737e415f311161c79968a4cb17a6890e4ecbe0eaa31b3244891ae1fcec8bab5",
-          "bytes": 44397
-        },
-        "thumb": {
-          "path": "v1/t/bb7e2e8c2871.webp",
-          "sha256": "33b1fa0d2ce0e4aa257ccb0d108006a7b1f26c1142fb096fe5ebda1b29bfc2bd",
-          "bytes": 1242
         }
       }
     },
@@ -3108,31 +2192,6 @@
           "path": "v1/t/c1feaf42dce6.webp",
           "sha256": "b784f8b98c92d3dd081605b86b82a477e7974d43ffc08febf7d234636e0795e9",
           "bytes": 1472
-        }
-      }
-    },
-    {
-      "id": "c597dcbd45c9",
-      "theme": "natal",
-      "name": "Natal 33",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/c597dcbd45c9.webp",
-          "sha256": "51f7e1458f8d0726ab087acce6fd60d853cb50f33b96e4de5eb8c12c3752e6ad",
-          "bytes": 48230
-        },
-        "audio": {
-          "path": "v1/a/c597dcbd45c9.ogg",
-          "sha256": "c4175a88bd9093927d8416db6e8c323bd52e07894573dd9a85238bb57cb9ebf9",
-          "bytes": 24329
-        },
-        "thumb": {
-          "path": "v1/t/c597dcbd45c9.webp",
-          "sha256": "fe10c1dfd20c19e2fb953846d08a85cbe11ff3aa02c2d777df027001d60a8f1f",
-          "bytes": 2520
         }
       }
     },
@@ -3412,31 +2471,6 @@
       }
     },
     {
-      "id": "ec784fc56a5b",
-      "theme": "natal",
-      "name": "Natal 24",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/ec784fc56a5b.webp",
-          "sha256": "6254686f7425972cfa849ef13559375b3bf40ab5aee913bf3fbed148bf789af8",
-          "bytes": 43558
-        },
-        "audio": {
-          "path": "v1/a/ec784fc56a5b.ogg",
-          "sha256": "fe725b548fc6c361ad4fbccc98f6e79bd065f580164e41d18ba6509ffca0d1b2",
-          "bytes": 22505
-        },
-        "thumb": {
-          "path": "v1/t/ec784fc56a5b.webp",
-          "sha256": "9b1e67c696b6b2c76181edea1f145900090077aca7c0a01326f97d4557f5a89c",
-          "bytes": 3294
-        }
-      }
-    },
-    {
       "id": "f2a82e87c17d",
       "theme": "ano-novo",
       "name": "Ano novo 03",
@@ -3487,31 +2521,6 @@
       }
     },
     {
-      "id": "f4b33e459c1c",
-      "theme": "natal",
-      "name": "Natal 11",
-      "animated": true,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/f4b33e459c1c.webp",
-          "sha256": "c86582c69d6c88abe0edf2c33ea45af9f3c49aa761b49f23f457e1a4d159f8d4",
-          "bytes": 459634
-        },
-        "audio": {
-          "path": "v1/a/f4b33e459c1c.ogg",
-          "sha256": "dcd825e3be21dd5915eb7d9070620aa650c2276149ccdbe22e174ee651e3359e",
-          "bytes": 21960
-        },
-        "thumb": {
-          "path": "v1/t/f4b33e459c1c.webp",
-          "sha256": "deff26193727d4df564da4602bd33e0cbeb5f7ec8ec5d9c97cb4aa9a3a6677d1",
-          "bytes": 1722
-        }
-      }
-    },
-    {
       "id": "f5105a8ca7f0",
       "theme": "gatos",
       "name": "Gatos 14",
@@ -3558,31 +2567,6 @@
           "path": "v1/t/f87d9115d755.webp",
           "sha256": "9148a8ee60242dac8e8d85e281fed6506428275d27215b9acb4d4951a32a5afd",
           "bytes": 1156
-        }
-      }
-    },
-    {
-      "id": "f940063cf1ad",
-      "theme": "natal",
-      "name": "Natal 26",
-      "animated": false,
-      "hasSound": true,
-      "publishedAt": "2026-12-23T20:00:05.658Z",
-      "files": {
-        "sticker": {
-          "path": "v1/s/f940063cf1ad.webp",
-          "sha256": "8a4d5a87e38c950d85bf7156268d86a49b863771e15d75da43d5d41b3460e829",
-          "bytes": 45670
-        },
-        "audio": {
-          "path": "v1/a/f940063cf1ad.ogg",
-          "sha256": "52b352731863a143abd5df27b7dc806ce4b83a179ad439481de72963bc53c640",
-          "bytes": 19964
-        },
-        "thumb": {
-          "path": "v1/t/f940063cf1ad.webp",
-          "sha256": "f265ad3a9662faff07d0be51c4c3df4e431082a642b5f4ef37caf5db58c34c1e",
-          "bytes": 3218
         }
       }
     },
@@ -3658,6 +2642,816 @@
           "path": "v1/t/fe12b0c038d2.webp",
           "sha256": "daa2d41fecb4924cf25ff3d2650abc2b39f124f6558ff682e8be3d22fad4f927",
           "bytes": 1110
+        }
+      }
+    },
+    {
+      "id": "f3c3d070dbb2",
+      "theme": "k-pop",
+      "name": "K-pop #1",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-28T17:16:54.018Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/f3c3d070dbb2.webp",
+          "sha256": "f3c3d070dbb26d69dbdef9a86c0bce1e7b2720209ea949a3861af2edec0bf04a",
+          "bytes": 396114
+        },
+        "audio": {
+          "path": "v1/a/f3c3d070dbb2.ogg",
+          "sha256": "2a59fff1d127f8f18778e58d57e8d9995d04c96e3994bcea568530a9ece0ee96",
+          "bytes": 65612
+        },
+        "thumb": {
+          "path": "v1/t/f3c3d070dbb2.webp",
+          "sha256": "6ee65d86dad27625a43b2d12be83b01732678e18e3e3b419810a4f9a56f9204c",
+          "bytes": 2476
+        }
+      }
+    },
+    {
+      "id": "089e3a146761",
+      "theme": "k-pop",
+      "name": "K-pop #2",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-28T17:16:53.018Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/089e3a146761.webp",
+          "sha256": "089e3a1467612b5779ea658bf626b847e0b850f98be585d435d9a6b11867110e",
+          "bytes": 380844
+        },
+        "audio": {
+          "path": "v1/a/089e3a146761.ogg",
+          "sha256": "0b4faf40e2e57b721dddb61126373b5f34ede1404209a9a0a7fd9b2d31981f0d",
+          "bytes": 65188
+        },
+        "thumb": {
+          "path": "v1/t/089e3a146761.webp",
+          "sha256": "d6d01138314d287fb24aff2bfbcd31267b31af0185f91ddb7c9de3f0d8e8cd24",
+          "bytes": 6490
+        }
+      }
+    },
+    {
+      "id": "9fc388a3109d",
+      "theme": "k-pop",
+      "name": "K-pop #3",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-28T17:16:52.019Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/9fc388a3109d.webp",
+          "sha256": "9fc388a3109d224bd0a939092dabb156e3f41a92f23fed95112b3a6325dfd436",
+          "bytes": 468314
+        },
+        "audio": {
+          "path": "v1/a/9fc388a3109d.ogg",
+          "sha256": "e96f5b2c1e6bb38656bc3366a277df909067ad8be453c2616e4d7fa857e0d7af",
+          "bytes": 60866
+        },
+        "thumb": {
+          "path": "v1/t/9fc388a3109d.webp",
+          "sha256": "2c74e0c11279c8106c3ee6867bc494788548c1dceb603f886486d8adbc39831f",
+          "bytes": 3594
+        }
+      }
+    },
+    {
+      "id": "cbbb3d5233ad",
+      "theme": "k-pop",
+      "name": "K-pop #4",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:51.019Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/cbbb3d5233ad.webp",
+          "sha256": "cbbb3d5233ad1beba6ba1331d0b437c62d15cd8ec9bd4f8a816288508c6bcb0a",
+          "bytes": 195638
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/cbbb3d5233ad.webp",
+          "sha256": "daff4ce4dba6bbf10adc35d47d263a5b1e00822b5464fcace97c7df2eaf76beb",
+          "bytes": 4006
+        }
+      }
+    },
+    {
+      "id": "be5f37dd07f2",
+      "theme": "k-pop",
+      "name": "K-pop #5",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:50.019Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/be5f37dd07f2.webp",
+          "sha256": "be5f37dd07f21ee8c96e1fc1c82bc01464147f8f30934251941f998dfb7b0fa6",
+          "bytes": 159798
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/be5f37dd07f2.webp",
+          "sha256": "bf38700e31a414b1b62f72dde83907450eb285f0730b78d3ea67583a0c63bb96",
+          "bytes": 4044
+        }
+      }
+    },
+    {
+      "id": "01b90a806cb2",
+      "theme": "k-pop",
+      "name": "K-pop #6",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:49.019Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/01b90a806cb2.webp",
+          "sha256": "01b90a806cb25a0af175870c3f512f33edcca3709821a4b1785b96152925a48d",
+          "bytes": 437842
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/01b90a806cb2.webp",
+          "sha256": "55d1891a127bc60315f62f1d90a23f1831b47bef2fc994728dcf1719cdc076a2",
+          "bytes": 7276
+        }
+      }
+    },
+    {
+      "id": "e064e74ad62f",
+      "theme": "k-pop",
+      "name": "K-pop #7",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:48.020Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/e064e74ad62f.webp",
+          "sha256": "e064e74ad62f16d45fc91c22dab5741652898b7d3be72742c2f041a49cfed936",
+          "bytes": 420330
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/e064e74ad62f.webp",
+          "sha256": "513cff0a55c4984491e50c0ff9e26232d2aa3239d9a58b98e6db81cf0b3ae6d8",
+          "bytes": 8536
+        }
+      }
+    },
+    {
+      "id": "f9c46743eac3",
+      "theme": "k-pop",
+      "name": "K-pop #8",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:47.020Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/f9c46743eac3.webp",
+          "sha256": "f9c46743eac38ff61df2c558efaaa7e329bf97be51b5fd65c589ec17c59f89cb",
+          "bytes": 260140
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/f9c46743eac3.webp",
+          "sha256": "def4cc1314ad811deba6461b6421082a9426f117506aebf2190b2ae4505dac37",
+          "bytes": 2724
+        }
+      }
+    },
+    {
+      "id": "71b9f15d67bd",
+      "theme": "k-pop",
+      "name": "K-pop #9",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:46.020Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/71b9f15d67bd.webp",
+          "sha256": "71b9f15d67bde3f9a36d5032ea025b271e5d9ae0bc5cb9536d1debdf18731a61",
+          "bytes": 86656
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/71b9f15d67bd.webp",
+          "sha256": "74a1c374161ed590ec30952b3b3b22c106807009347486d3bf3cd19c2bc5cb21",
+          "bytes": 4548
+        }
+      }
+    },
+    {
+      "id": "9923ab191e8a",
+      "theme": "k-pop",
+      "name": "K-pop #10",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:45.020Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/9923ab191e8a.webp",
+          "sha256": "9923ab191e8a7fca2c8f916e8fea924fede7222b2f96d4206946263ee6e8e780",
+          "bytes": 471578
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/9923ab191e8a.webp",
+          "sha256": "21f8f7b3cf6639cdc0488fda4d9b82b28ceb980ce077d3effc4af296b7308f94",
+          "bytes": 3568
+        }
+      }
+    },
+    {
+      "id": "10f8dd0ed34f",
+      "theme": "k-pop",
+      "name": "K-pop #11",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:44.020Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/10f8dd0ed34f.webp",
+          "sha256": "10f8dd0ed34ffae6d76afbd06f7dfeeda510eeebb3a92116b7fb8210025fa726",
+          "bytes": 455736
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/10f8dd0ed34f.webp",
+          "sha256": "2e81c0a552b7cf061013ce7c4e6b7800c871be49fea42e7269e74fbc3296b8fa",
+          "bytes": 7904
+        }
+      }
+    },
+    {
+      "id": "923d233b8314",
+      "theme": "k-pop",
+      "name": "K-pop #12",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:43.020Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/923d233b8314.webp",
+          "sha256": "923d233b8314d830b05b301dfefece7e01586d8448d12f0050fe76881347e501",
+          "bytes": 76804
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/923d233b8314.webp",
+          "sha256": "bc6cdf071c105241ff6012c0793180086d4f7918898389f81319713d263112d5",
+          "bytes": 2284
+        }
+      }
+    },
+    {
+      "id": "b9ad21dcdb0b",
+      "theme": "k-pop",
+      "name": "K-pop #13",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:42.021Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/b9ad21dcdb0b.webp",
+          "sha256": "b9ad21dcdb0b0e3082f2f3a5de3dff253110f3df2b3a1ac14be209a8515855e5",
+          "bytes": 47214
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/b9ad21dcdb0b.webp",
+          "sha256": "214ea8bd6170211fa3606aea2234069005b7623c0c976873d8b48ee639277914",
+          "bytes": 3678
+        }
+      }
+    },
+    {
+      "id": "161521c1e70e",
+      "theme": "k-pop",
+      "name": "K-pop #14",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:41.021Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/161521c1e70e.webp",
+          "sha256": "161521c1e70ef10627cbf5d6c38ce0ad53eb06ef433b0f4cbb008ec8ed886a0f",
+          "bytes": 326436
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/161521c1e70e.webp",
+          "sha256": "963c03cac026cc36abcd41af9ed99538991c7c48dcdf7a4e7806dea5484cb706",
+          "bytes": 6064
+        }
+      }
+    },
+    {
+      "id": "93503a83a9b6",
+      "theme": "k-pop",
+      "name": "K-pop #15",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:40.021Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/93503a83a9b6.webp",
+          "sha256": "93503a83a9b66fbdddcbe88f1cb6b000fd0173a59bf7fe6b1a39513612398a8c",
+          "bytes": 232122
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/93503a83a9b6.webp",
+          "sha256": "4fd37802a5f7917b2d062109886ca528fb3aa431c3bd3bd2c3682823a994021a",
+          "bytes": 2592
+        }
+      }
+    },
+    {
+      "id": "c0a1033180ce",
+      "theme": "k-pop",
+      "name": "K-pop #16",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:39.021Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/c0a1033180ce.webp",
+          "sha256": "c0a1033180ce11140f0d64399846a8a45ad5efbcd794614ddcc7cf298f540022",
+          "bytes": 237012
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/c0a1033180ce.webp",
+          "sha256": "8f67b114ad01de92009b4a024a56ec721eb27d4ce1815641463e44209dbd1f33",
+          "bytes": 3054
+        }
+      }
+    },
+    {
+      "id": "0f869a9e04f8",
+      "theme": "k-pop",
+      "name": "K-pop #17",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:38.021Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/0f869a9e04f8.webp",
+          "sha256": "0f869a9e04f811f18a980c699e9a4f90e767e13b9ebdf82d5732321c7b837a58",
+          "bytes": 71362
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/0f869a9e04f8.webp",
+          "sha256": "1f3b5bcd2ae96e9c95b52526a02398661ef3d7fd72aef926bc76410887135270",
+          "bytes": 4670
+        }
+      }
+    },
+    {
+      "id": "578fd0608a7a",
+      "theme": "k-pop",
+      "name": "K-pop #18",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:37.022Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/578fd0608a7a.webp",
+          "sha256": "578fd0608a7a9414f5bf9acde3da5736cf83c51731322d0b6ff1178d03324eed",
+          "bytes": 62382
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/578fd0608a7a.webp",
+          "sha256": "2ad5d4d7cc5b9779058576c16ff6ab9eb100611af7cc9cc415dfb3067b83c995",
+          "bytes": 2860
+        }
+      }
+    },
+    {
+      "id": "e72c7f906ff2",
+      "theme": "k-pop",
+      "name": "K-pop #19",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:36.022Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/e72c7f906ff2.webp",
+          "sha256": "e72c7f906ff2577c009777bf51343c784177a4faa0dfd774738231c327182503",
+          "bytes": 69334
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/e72c7f906ff2.webp",
+          "sha256": "edd761afb5e65367edcc8d7d0da7e449c57ded5cae84d04988ecdd741ecc89b8",
+          "bytes": 3840
+        }
+      }
+    },
+    {
+      "id": "5310ecbc3f49",
+      "theme": "k-pop",
+      "name": "K-pop #20",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:16:35.022Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/5310ecbc3f49.webp",
+          "sha256": "5310ecbc3f49f6784cd010e8f6795f1231d2612ec235a71a107fd4d42fa4d7ef",
+          "bytes": 94386
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/5310ecbc3f49.webp",
+          "sha256": "027e03db725c731a01fea4875bdd2f6b7039d6eb55d53dcf7cba9d32e5ad4712",
+          "bytes": 8686
+        }
+      }
+    },
+    {
+      "id": "161c172f5512a48e",
+      "theme": "bom-dia",
+      "name": "Snoopy Morning",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:19.503Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/161c172f5512a48e.webp",
+          "sha256": "161c172f5512a48ebad83194ecf571e2a008d4d128c13cc9cf3d5033005309f6",
+          "bytes": 463598
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/161c172f5512a48e.webp",
+          "sha256": "a204d6a89d2c2e70b309cf085d479ad28f0aa7fbc57e8d5958095b047ce13de5",
+          "bytes": 17440
+        }
+      }
+    },
+    {
+      "id": "d4bd956a0b4b0132",
+      "theme": "bom-dia",
+      "name": "Bom Dia Greeting",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:19.505Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/d4bd956a0b4b0132.webp",
+          "sha256": "d4bd956a0b4b013282f8e541efd5573bf8396c74f6807d169d18a265f4791526",
+          "bytes": 490390
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/d4bd956a0b4b0132.webp",
+          "sha256": "407cdeaac0603299b37300021abc5179c127b5373ce54fafdb8ff28dfd5cd8b7",
+          "bytes": 12410
+        }
+      }
+    },
+    {
+      "id": "3e9861dc042c90ba",
+      "theme": "bom-dia",
+      "name": "Bom Dia Testinha",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:19.506Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/3e9861dc042c90ba.webp",
+          "sha256": "3e9861dc042c90ba2c4ab252cb9a85634ef022a22da08c9f4cf307cb637c43b7",
+          "bytes": 202714
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/3e9861dc042c90ba.webp",
+          "sha256": "44cd86086411866ac4d3a51eb8fc5ac3bb25e85469cc152a4f50243895df28ef",
+          "bytes": 28422
+        }
+      }
+    },
+    {
+      "id": "5eef370ce3f25e25",
+      "theme": "bom-dia",
+      "name": "Bom Dia Bom Dia Deus",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:19.507Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/5eef370ce3f25e25.webp",
+          "sha256": "5eef370ce3f25e25a81d6ca9da17bba45c02a164e6f789f5749486532543c3e0",
+          "bytes": 283470
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/5eef370ce3f25e25.webp",
+          "sha256": "97f8dfea834ec49da700e503ac8685e5ab322009d81246fbc3c901d658122033",
+          "bytes": 14884
+        }
+      }
+    },
+    {
+      "id": "6d0913f86725ad78",
+      "theme": "bom-dia",
+      "name": "Bom Dia",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:19.507Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/6d0913f86725ad78.webp",
+          "sha256": "6d0913f86725ad785a83965ee475789c2ddcc62d6017316c183d90aa754e5c93",
+          "bytes": 382718
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/6d0913f86725ad78.webp",
+          "sha256": "b5cedd442015ff37831b9967a1e2d6fe87e681299f58b0058be0b86cc84badbe",
+          "bytes": 5070
+        }
+      }
+    },
+    {
+      "id": "f1b7a2eaee667ae6",
+      "theme": "bom-dia",
+      "name": "Bom Dia Bom Dia Meu",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:19.508Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/f1b7a2eaee667ae6.webp",
+          "sha256": "f1b7a2eaee667ae6307859bf361031989b931774e35fed141a81d427f2ee56be",
+          "bytes": 414858
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/f1b7a2eaee667ae6.webp",
+          "sha256": "a0531d164032e556fafc2f1550d529e7a1bfea744371a5f52912533c58368bcc",
+          "bytes": 12860
+        }
+      }
+    },
+    {
+      "id": "870a87b7d9005192",
+      "theme": "bom-dia",
+      "name": "Good Morning Sun Good Morning",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:35.986Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/870a87b7d9005192.webp",
+          "sha256": "870a87b7d9005192d1af2eb2d168fe048458b6a6335402eba18509e888858e67",
+          "bytes": 492872
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/870a87b7d9005192.webp",
+          "sha256": "10ff68606b8e55c8658f299d2aa666630dcb15f3a5582ea08f780fddbfa5d07d",
+          "bytes": 16146
+        }
+      }
+    },
+    {
+      "id": "3b985f95f858b5fc",
+      "theme": "bom-dia",
+      "name": "Kk Good Morning",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:35.988Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/3b985f95f858b5fc.webp",
+          "sha256": "3b985f95f858b5fc333c683065fdd5a1522b1c35bae88a18a50bcedffcd74435",
+          "bytes": 275980
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/3b985f95f858b5fc.webp",
+          "sha256": "253756c7ffea5dcd35720262f5a7bf1652538ef2713fe14d0500ac44354c9b9f",
+          "bytes": 16150
+        }
+      }
+    },
+    {
+      "id": "2c04bad544d93754",
+      "theme": "bom-dia",
+      "name": "Cute Good Morning",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:35.988Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/2c04bad544d93754.webp",
+          "sha256": "2c04bad544d93754446d2bd02bce2204b28adaa061d1a82ca9cb1fa3bff67906",
+          "bytes": 140524
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/2c04bad544d93754.webp",
+          "sha256": "8fc1216169b04789b0337effbfd30d11201ca609710b012a20643b8f55ea5e7e",
+          "bytes": 16690
+        }
+      }
+    },
+    {
+      "id": "2c7bac6e9cbdb444",
+      "theme": "bom-dia",
+      "name": "Ednastochi Feliz",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:35.989Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/2c7bac6e9cbdb444.webp",
+          "sha256": "2c7bac6e9cbdb444e51132de0f9faecef6b51ae2edda3bcf00e36fdeb4cb25d4",
+          "bytes": 274040
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/2c7bac6e9cbdb444.webp",
+          "sha256": "ad2425c2f43696f289b9403f3bb5cf9dd60e9a65532ac6539836f542722c0cb3",
+          "bytes": 22854
+        }
+      }
+    },
+    {
+      "id": "6eae99870c6cf489",
+      "theme": "bom-dia",
+      "name": "Bom Dia 11",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:35.989Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/6eae99870c6cf489.webp",
+          "sha256": "6eae99870c6cf489f30585d8784c29db83b87290039fe58c52576da4ec85858f",
+          "bytes": 70008
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/6eae99870c6cf489.webp",
+          "sha256": "029ee9c9969f0af9dee548f126c57347e6a1a6087864ca6c2977df086fd34560",
+          "bytes": 15952
+        }
+      }
+    },
+    {
+      "id": "a39240f6eb225f19",
+      "theme": "bom-dia",
+      "name": "A7 Aman Morning",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:35.989Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/a39240f6eb225f19.webp",
+          "sha256": "a39240f6eb225f19b27ee9c716e229a62fdce75faeb8a275a12c22c667501675",
+          "bytes": 31206
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/a39240f6eb225f19.webp",
+          "sha256": "e5c8042cd6461445cacabc4869365e181ad2c57a88ac1f7e2067538ffd05240c",
+          "bytes": 13418
+        }
+      }
+    },
+    {
+      "id": "20059c3abbd70018",
+      "theme": "bom-dia",
+      "name": "Uaa01",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:56.904Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/20059c3abbd70018.webp",
+          "sha256": "20059c3abbd700186eb7f11c4752c91400a2c1210ec4c97657d72f0eac2e90ef",
+          "bytes": 59958
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/20059c3abbd70018.webp",
+          "sha256": "73f798b68ffa9ca613a5bf3bfdec937f198ed61407a1f0767d1c186b61c2d069",
+          "bytes": 24568
+        }
+      }
+    },
+    {
+      "id": "62cfacb1811411ae",
+      "theme": "bom-dia",
+      "name": "Bom Dia 14",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:56.904Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/62cfacb1811411ae.webp",
+          "sha256": "62cfacb1811411ae09cc3c64ac39a60405988c64f73852350fdc8bd0e211830f",
+          "bytes": 72036
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/62cfacb1811411ae.webp",
+          "sha256": "6fd8f265c36db0f49f28c17eb5a4966186623558676b0450bae1cfba244c188b",
+          "bytes": 34612
+        }
+      }
+    },
+    {
+      "id": "dacc91232c74fe9f",
+      "theme": "bom-dia",
+      "name": "Bom Dia 15",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:56.905Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/dacc91232c74fe9f.webp",
+          "sha256": "dacc91232c74fe9fe47a424cb15b871c90c87b361ddd94e04de7a756add8e45c",
+          "bytes": 496672
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/dacc91232c74fe9f.webp",
+          "sha256": "fe57dddaaa0809efe961b4a5ee78ad7377d8d2d2d81e3c1c6d74c811680552e2",
+          "bytes": 34372
+        }
+      }
+    },
+    {
+      "id": "b70ef625ddb682ea",
+      "theme": "bom-dia",
+      "name": "Credito Consignado",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:56.906Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/b70ef625ddb682ea.webp",
+          "sha256": "b70ef625ddb682eafa3832434562ff0ba684b00132a5421a6178e00bdb0c6bbe",
+          "bytes": 334928
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/b70ef625ddb682ea.webp",
+          "sha256": "ffad0d32d693449cff900603c00f7240746a0d122378310ba726189317876b92",
+          "bytes": 13642
+        }
+      }
+    },
+    {
+      "id": "6516c43ee981444e",
+      "theme": "bom-dia",
+      "name": "Bom Dia Good Day",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:56.907Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/6516c43ee981444e.webp",
+          "sha256": "6516c43ee981444e0c5e582d5f9d370f309b556d81a2c40eeee30fcd15675557",
+          "bytes": 21182
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/6516c43ee981444e.webp",
+          "sha256": "53d3fa692719bc069680c2866402ea3cd1a0d9d23da5e73bb70603ae58215f50",
+          "bytes": 4812
+        }
+      }
+    },
+    {
+      "id": "0c080084c2470fef",
+      "theme": "bom-dia",
+      "name": "Good Morning Alarm",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:18:56.908Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/0c080084c2470fef.webp",
+          "sha256": "0c080084c2470fefac9ed7828eb56ff9c61dcc72759f76342d85c9b665c8e57a",
+          "bytes": 161324
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/0c080084c2470fef.webp",
+          "sha256": "ae144d3053aee88535968e313cda367d85799dde4bf5d5ab4310fa492b2a6156",
+          "bytes": 18076
         }
       }
     }
