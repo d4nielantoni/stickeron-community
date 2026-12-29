@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:18:56.908Z",
+  "updatedAt": "2026-12-29T00:52:07.030Z",
   "themes": [
     {
       "id": "ano-novo",
@@ -3452,6 +3452,573 @@
           "path": "v1/t/0c080084c2470fef.webp",
           "sha256": "ae144d3053aee88535968e313cda367d85799dde4bf5d5ab4310fa492b2a6156",
           "bytes": 18076
+        }
+      }
+    },
+    {
+      "id": "37702dcc8fea0b72",
+      "theme": "harry-potter",
+      "name": "Harry Potter Gryffindor",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:16.909Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/37702dcc8fea0b72.webp",
+          "sha256": "37702dcc8fea0b72c5271bbcc6838b9bda0883c1579122901fe6249ac36775f6",
+          "bytes": 237278
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/37702dcc8fea0b72.webp",
+          "sha256": "ba55c3a14ae013eb314bb1ad6e29cb4abeafc85b0714d5997af3a6a29addac06",
+          "bytes": 15562
+        }
+      }
+    },
+    {
+      "id": "d388474aaa38654d",
+      "theme": "harry-potter",
+      "name": "Harry Potter Head Pat",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:16.909Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/d388474aaa38654d.webp",
+          "sha256": "d388474aaa38654d30899814cc089937e66b640c3317ff53a85365c8d7a1aba7",
+          "bytes": 65526
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/d388474aaa38654d.webp",
+          "sha256": "16acaa954e50968aeccd1f9e945477ff2edd47c10a494679a110cb76d39117cc",
+          "bytes": 8724
+        }
+      }
+    },
+    {
+      "id": "d650be5d3f9bf2cc",
+      "theme": "harry-potter",
+      "name": "Harry",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:16.910Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/d650be5d3f9bf2cc.webp",
+          "sha256": "d650be5d3f9bf2ccbfcde0870d5d0314832ec01c184602932b90fcec3826f950",
+          "bytes": 21048
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/d650be5d3f9bf2cc.webp",
+          "sha256": "c73c5171163d12208d98f497cc8e80d84f0bf2fcf3637bedba1d2072a7676f42",
+          "bytes": 9602
+        }
+      }
+    },
+    {
+      "id": "6b0389f822a331bc",
+      "theme": "harry-potter",
+      "name": "Hermione Granger",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:16.910Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/6b0389f822a331bc.webp",
+          "sha256": "6b0389f822a331bc44ba3312d8a92e6d776f3a553a5c0e1c05bddf50e78cd395",
+          "bytes": 32574
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/6b0389f822a331bc.webp",
+          "sha256": "01a7299213f3d60045d4a2a0bfe38047af93ab5b3ed9f244f0516a7feb2f53c1",
+          "bytes": 4110
+        }
+      }
+    },
+    {
+      "id": "c9f6490a6d99bfad",
+      "theme": "harry-potter",
+      "name": "Hermione Granger Harry Potter",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:16.911Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/c9f6490a6d99bfad.webp",
+          "sha256": "c9f6490a6d99bfada1c461146fcfc14a93292cec409b906d0f836ef7f112493a",
+          "bytes": 133576
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/c9f6490a6d99bfad.webp",
+          "sha256": "10e6f51d0e0dff9e72ca0204b82c1ab1725bac68f1027db9d9115012dda1dcde",
+          "bytes": 3650
+        }
+      }
+    },
+    {
+      "id": "be04cdbbb621b003",
+      "theme": "harry-potter",
+      "name": "Hermione Granger Harry Potter 6",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:16.911Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/be04cdbbb621b003.webp",
+          "sha256": "be04cdbbb621b003e680e180afc447e3b31532fa7e67f3ad9d43d1b0d51d3219",
+          "bytes": 120540
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/be04cdbbb621b003.webp",
+          "sha256": "b70d26d76b9daab2e33dfa93a8697baaad166d20b0f53764250b4deefabcf988",
+          "bytes": 3642
+        }
+      }
+    },
+    {
+      "id": "f332fcf3d99b2d7d",
+      "theme": "harry-potter",
+      "name": "Rony - Ron Weasley Harry Potter",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:40.482Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/f332fcf3d99b2d7d.webp",
+          "sha256": "f332fcf3d99b2d7d277aecf69aec57a71509575c10e8a46d2268d4ff15c90e79",
+          "bytes": 65766
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/f332fcf3d99b2d7d.webp",
+          "sha256": "0a98449397335312bd4b9b0038019c89aec7d671e72313e11dd33b155f7386e4",
+          "bytes": 9384
+        }
+      }
+    },
+    {
+      "id": "d305e4676f42f4db",
+      "theme": "harry-potter",
+      "name": "Rony - Ron Weasley Hermione Granger",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:40.483Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/d305e4676f42f4db.webp",
+          "sha256": "d305e4676f42f4dbc759cad5f87dd5650e00428d20223bedfab198056025db65",
+          "bytes": 190416
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/d305e4676f42f4db.webp",
+          "sha256": "797e99bbd8b593263a156022bc258b6fd218b52144f63cca4829d5c4f1853c13",
+          "bytes": 7002
+        }
+      }
+    },
+    {
+      "id": "02cfd04d6317307c",
+      "theme": "harry-potter",
+      "name": "Rony - Harry Potter Eye Roll",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:40.483Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/02cfd04d6317307c.webp",
+          "sha256": "02cfd04d6317307c229df7dd58087bb13ae4375943d6651f728906f5f337506e",
+          "bytes": 95000
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/02cfd04d6317307c.webp",
+          "sha256": "5b8575da5cce79da51d65d386a11d802d609442a5beabb507d681ce1eff3d287",
+          "bytes": 3514
+        }
+      }
+    },
+    {
+      "id": "be5269e4524b509c",
+      "theme": "harry-potter",
+      "name": "Dumbledore - Chocolate Frog",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:40.483Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/be5269e4524b509c.webp",
+          "sha256": "be5269e4524b509c9d0f9cf3110d12d2ac4e5f67b68cbbcd913f91413857e4d3",
+          "bytes": 111060
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/be5269e4524b509c.webp",
+          "sha256": "2079b3e1a595370f7353eb9a73a4fae9b9a12b5a4878db238fc27ebb873004f2",
+          "bytes": 14806
+        }
+      }
+    },
+    {
+      "id": "b099115eb472d40a",
+      "theme": "harry-potter",
+      "name": "Change Outfit Albus Dumbledore",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:40.485Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/b099115eb472d40a.webp",
+          "sha256": "b099115eb472d40a421b317a2800f76aa654669ddad4800a121fc72cfa5a4c78",
+          "bytes": 452600
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/b099115eb472d40a.webp",
+          "sha256": "d368a096d823ac244d3679a16fc4097baa9e9defea380b459e5d9025af8583ae",
+          "bytes": 8406
+        }
+      }
+    },
+    {
+      "id": "79cc871d1fae22ec",
+      "theme": "harry-potter",
+      "name": "Dumbledore - Asked Calmly Benjammins",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:40.486Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/79cc871d1fae22ec.webp",
+          "sha256": "79cc871d1fae22ec7f5eec18c3dde89b56c99aa03bdf46e726eb55c7e109b180",
+          "bytes": 485256
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/79cc871d1fae22ec.webp",
+          "sha256": "12bdf58bfbda2b98e48e7ed08a9a0f6a8ffaded2735c26446600273fcf4860b9",
+          "bytes": 10386
+        }
+      }
+    },
+    {
+      "id": "96bcc6f0f9dfc104",
+      "theme": "harry-potter",
+      "name": "Professor Snape Harry Potter",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:43.857Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/96bcc6f0f9dfc104.webp",
+          "sha256": "96bcc6f0f9dfc104cd65b95b75dc74eb2e49c0b67a5d0ef80a49c6cbe422d570",
+          "bytes": 84944
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/96bcc6f0f9dfc104.webp",
+          "sha256": "5a5d4016f343c758a939bdab6d590df6782b4592b95c8e807999b438a3f675c7",
+          "bytes": 2380
+        }
+      }
+    },
+    {
+      "id": "af6c19dca83c41c4",
+      "theme": "harry-potter",
+      "name": "Snape Harry Potter",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:43.857Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/af6c19dca83c41c4.webp",
+          "sha256": "af6c19dca83c41c477ef800d3ea93ab9b63c2fb50b4f42adc761fdfdcec56c1c",
+          "bytes": 70698
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/af6c19dca83c41c4.webp",
+          "sha256": "9fc5d580cb71850b9a2575937ba02c1f8f693807595ff86dfcaedce3621b30cb",
+          "bytes": 2922
+        }
+      }
+    },
+    {
+      "id": "469443a8c260cec5",
+      "theme": "harry-potter",
+      "name": "Snape - Magic Harry Potter",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:43.857Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/469443a8c260cec5.webp",
+          "sha256": "469443a8c260cec56ad363635a74b0c6a9444ed99ee0e3fb8696f3fd0202c6db",
+          "bytes": 54016
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/469443a8c260cec5.webp",
+          "sha256": "7519bf6523d3ff6a8d449805586bbfe0485c6bb9599828fca6cc5129cd0fc125",
+          "bytes": 12342
+        }
+      }
+    },
+    {
+      "id": "385d08dc30f73a1d",
+      "theme": "harry-potter",
+      "name": "Dobby - Harry Potter Owl",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:43.858Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/385d08dc30f73a1d.webp",
+          "sha256": "385d08dc30f73a1d8edcf53a6600fe863e16dfb8f80ef5e0b58d40c56733c53f",
+          "bytes": 37182
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/385d08dc30f73a1d.webp",
+          "sha256": "299f3a2773fee3c1429bb7303b8b341b2a958bd66467df3fbcdecac4dd502167",
+          "bytes": 15632
+        }
+      }
+    },
+    {
+      "id": "657db0c1d41cbd84",
+      "theme": "harry-potter",
+      "name": "Dobby - Mug Cute",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:43.859Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/657db0c1d41cbd84.webp",
+          "sha256": "657db0c1d41cbd840bceaee59360ece6958a29c71edb6fa92f5405353927e605",
+          "bytes": 50946
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/657db0c1d41cbd84.webp",
+          "sha256": "3b68be768dedc0d5eb59767f63f62a39a83158bcf3a1c24cfb0bc65c11b47b30",
+          "bytes": 6466
+        }
+      }
+    },
+    {
+      "id": "246075fae4dd8637",
+      "theme": "harry-potter",
+      "name": "Dobby",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:34:43.859Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/246075fae4dd8637.webp",
+          "sha256": "246075fae4dd8637a1ce19c7da4f49cfd59769a0765f32f1c2f91ca0c1f4d6a6",
+          "bytes": 256352
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/246075fae4dd8637.webp",
+          "sha256": "19a977265f60fa8700a5c324718b3dc6fbd9e2254e07d2d0d48e382ba27951cb",
+          "bytes": 9202
+        }
+      }
+    },
+    {
+      "id": "d83fc115acd3d9d6",
+      "theme": "harry-potter",
+      "name": "Voldemort - Devanpotte",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:35:15.369Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/d83fc115acd3d9d6.webp",
+          "sha256": "d83fc115acd3d9d65668b68a57ced43adc8a1fc1604d9bf7a7ccc02e82132b01",
+          "bytes": 311358
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/d83fc115acd3d9d6.webp",
+          "sha256": "267a31ecba53741071d5be5eca0ebe9e168ca4de362729265dff391a46191ba6",
+          "bytes": 6008
+        }
+      }
+    },
+    {
+      "id": "17034470c4e539b6",
+      "theme": "harry-potter",
+      "name": "Voldemort - Gaster Andrew Cunningham",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:35:15.370Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/17034470c4e539b6.webp",
+          "sha256": "17034470c4e539b62f53870e46307ccee67669db4e413a722fd00055e0aee807",
+          "bytes": 14536
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/17034470c4e539b6.webp",
+          "sha256": "d9fbbe31c3440a18913f58f2611fc7134a467a098b14b1f7e5fd7a20d349c970",
+          "bytes": 6612
+        }
+      }
+    },
+    {
+      "id": "680297fd176e75ad",
+      "theme": "harry-potter",
+      "name": "Voldemort - Draco Malfoy Harry Potter",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:35:15.370Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/680297fd176e75ad.webp",
+          "sha256": "680297fd176e75ada1cae5442da5d33979b353d8db51f85d59588ecbc02b1acc",
+          "bytes": 63640
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/680297fd176e75ad.webp",
+          "sha256": "875ec0bbd37477211363aa5bfc5231eada1fa9a64a844d27262f4733ce7820bb",
+          "bytes": 8456
+        }
+      }
+    },
+    {
+      "id": "15acd57a46e624dc",
+      "theme": "harry-potter",
+      "name": "Draco Malfoy Harry Potter",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:35:15.371Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/15acd57a46e624dc.webp",
+          "sha256": "15acd57a46e624dc6863426e873fd73aa6347defc4ebde5227e86045add34757",
+          "bytes": 200152
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/15acd57a46e624dc.webp",
+          "sha256": "7aeeff8c1acdc649700b61452a85aea75a985c3efa022ac9a72967a0167cff96",
+          "bytes": 4586
+        }
+      }
+    },
+    {
+      "id": "2b4139860578f9cd",
+      "theme": "harry-potter",
+      "name": "Draco Malfoy - Ginny Weasley Surprised",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:35:15.371Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/2b4139860578f9cd.webp",
+          "sha256": "2b4139860578f9cdcc94f0c1ac3a4356102ebef6df758f7044b8ba5f953cf376",
+          "bytes": 23772
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/2b4139860578f9cd.webp",
+          "sha256": "ca511f0a315178c0497bfeb4dd1e555e30342d930fc840caf234afc6f32b8334",
+          "bytes": 3532
+        }
+      }
+    },
+    {
+      "id": "217bf84e8747316f",
+      "theme": "harry-potter",
+      "name": "Draco Malfoy - Magic Harry Potter",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-28T17:35:15.372Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/217bf84e8747316f.webp",
+          "sha256": "217bf84e8747316f8877bb8545c09ad79439fb871b7bc7f2fa8d0641f0d16ed1",
+          "bytes": 34766
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/217bf84e8747316f.webp",
+          "sha256": "162d7942084822343f1c85716efaf49519c7e25f2c2fd8466da33e21928537ea",
+          "bytes": 10646
+        }
+      }
+    },
+    {
+      "id": "495f60b7e89a0ae3",
+      "theme": "gatos",
+      "name": "Pack de Figurinhas 🫣",
+      "animated": false,
+      "hasSound": false,
+      "publishedAt": "2026-12-29T00:51:34.209Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/495f60b7e89a0ae3.webp",
+          "sha256": "495f60b7e89a0ae308a5c48d628ca2ea24eab6855898e4f2e8c0acf261e5a16d",
+          "bytes": 53100
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/495f60b7e89a0ae3.webp",
+          "sha256": "40c766e7e40211e8b791a270f21edd2bca6387b5d4603b6b398d3094169f8f52",
+          "bytes": 5110
+        }
+      }
+    },
+    {
+      "id": "a82ba4d8277a78b8",
+      "theme": "gatos",
+      "name": "Pack de Figurinhas 🫣",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-29T00:52:00.220Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/a82ba4d8277a78b8.webp",
+          "sha256": "a82ba4d8277a78b8d02c30c837cd2406a93dde384651b82fdc87ea04014edb96",
+          "bytes": 389890
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/a82ba4d8277a78b8.webp",
+          "sha256": "31623da74048153d5613a8bc7e702ef549720c212849550e6e24af29eae0db5e",
+          "bytes": 5264
+        }
+      }
+    },
+    {
+      "id": "f5bd2b1a9bf7b0ca",
+      "theme": "gatos",
+      "name": "Pack de Figurinhas 🫣",
+      "animated": true,
+      "hasSound": false,
+      "publishedAt": "2026-12-29T00:52:07.029Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/f5bd2b1a9bf7b0ca.webp",
+          "sha256": "f5bd2b1a9bf7b0ca73fe7fe7c8de25868fd2144879c4ac984246bbb65a813efa",
+          "bytes": 435144
+        },
+        "audio": null,
+        "thumb": {
+          "path": "v1/t/f5bd2b1a9bf7b0ca.webp",
+          "sha256": "c8a784e41de49111a292f76dd3834b495ced541698033a7e53979d6e1ce2f8c3",
+          "bytes": 6642
         }
       }
     }
