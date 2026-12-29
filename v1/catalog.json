@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:52:07.030Z",
+  "updatedAt": "2026-12-29T00:56:47.731Z",
   "themes": [
     {
       "id": "ano-novo",
@@ -3962,7 +3962,7 @@
     {
       "id": "495f60b7e89a0ae3",
       "theme": "gatos",
-      "name": "Pack de Figurinhas 🫣",
+      "name": "Gato Flor",
       "animated": false,
       "hasSound": false,
       "publishedAt": "2026-12-29T00:51:34.209Z",
@@ -3983,7 +3983,7 @@
     {
       "id": "a82ba4d8277a78b8",
       "theme": "gatos",
-      "name": "Pack de Figurinhas 🫣",
+      "name": "Gato Livro",
       "animated": true,
       "hasSound": false,
       "publishedAt": "2026-12-29T00:52:00.220Z",
@@ -4004,7 +4004,7 @@
     {
       "id": "f5bd2b1a9bf7b0ca",
       "theme": "gatos",
-      "name": "Pack de Figurinhas 🫣",
+      "name": "Gato Óculos",
       "animated": true,
       "hasSound": false,
       "publishedAt": "2026-12-29T00:52:07.029Z",
