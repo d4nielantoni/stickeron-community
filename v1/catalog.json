@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:56:47.731Z",
+  "updatedAt": "2026-12-29T16:35:30.377Z",
   "themes": [
     {
       "id": "ano-novo",
@@ -4019,6 +4019,206 @@
           "path": "v1/t/f5bd2b1a9bf7b0ca.webp",
           "sha256": "c8a784e41de49111a292f76dd3834b495ced541698033a7e53979d6e1ce2f8c3",
           "bytes": 6642
+        }
+      }
+    },
+    {
+      "id": "9b403a5a231ca446",
+      "theme": "ano-novo",
+      "name": "Ano novo 13",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-29T16:34:33.369Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/9b403a5a231ca446.webp",
+          "sha256": "9b403a5a231ca44656a83385b1a77848759951ad3d661b3439b001619746aefd",
+          "bytes": 472430
+        },
+        "audio": {
+          "path": "v1/a/9b403a5a231ca446.ogg",
+          "sha256": "f412e5136b088a268f0dfdbbbb24c3c009cebdcc21f0798e1e160707d39d4e36",
+          "bytes": 17719
+        },
+        "thumb": {
+          "path": "v1/t/9b403a5a231ca446.webp",
+          "sha256": "6bb59f793ad911de32b749f039ca59e09294bb2bd4f94a5018e89c7f60c370ee",
+          "bytes": 8900
+        }
+      }
+    },
+    {
+      "id": "0e329646f5d24143",
+      "theme": "ano-novo",
+      "name": "Ano novo 14",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-29T16:34:33.371Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/0e329646f5d24143.webp",
+          "sha256": "0e329646f5d24143d4daaabe6af724bacc7689319f605e1b0b910e3d2377404b",
+          "bytes": 450860
+        },
+        "audio": {
+          "path": "v1/a/0e329646f5d24143.ogg",
+          "sha256": "60189271582e0528fd2878be1e3325b272a33d843d0553af2244227b01dd746b",
+          "bytes": 17633
+        },
+        "thumb": {
+          "path": "v1/t/0e329646f5d24143.webp",
+          "sha256": "460def34ab1a2bd6f0e3d74509522f4b52d75367280376e894f5332a211445a7",
+          "bytes": 10580
+        }
+      }
+    },
+    {
+      "id": "9b081c06a144c48c",
+      "theme": "ano-novo",
+      "name": "Ano novo 15",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-29T16:34:33.372Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/9b081c06a144c48c.webp",
+          "sha256": "9b081c06a144c48c945036706451494f3da76d3679e36f418cb874d654979c11",
+          "bytes": 406818
+        },
+        "audio": {
+          "path": "v1/a/9b081c06a144c48c.ogg",
+          "sha256": "d64e565fd19a5589f1625b9835e390c78ab0925dad86899cfb2cff4c610f7fdc",
+          "bytes": 17655
+        },
+        "thumb": {
+          "path": "v1/t/9b081c06a144c48c.webp",
+          "sha256": "df5dccb5b33005a46336bd19d66efe0d1c4bd83d7a79d23f3a81854ecb1da0a6",
+          "bytes": 10566
+        }
+      }
+    },
+    {
+      "id": "93aa5f2da0e44e5f",
+      "theme": "ano-novo",
+      "name": "Ano novo 16",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-29T16:34:33.375Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/93aa5f2da0e44e5f.webp",
+          "sha256": "93aa5f2da0e44e5fa8f2770eb88b315cad99b14c1f5e49276e9347d2575aca06",
+          "bytes": 440292
+        },
+        "audio": {
+          "path": "v1/a/93aa5f2da0e44e5f.ogg",
+          "sha256": "429ffdef17a38be8c4cb52d3fe0caced82d1d057dc9aeefda3fa7e3d02ec675e",
+          "bytes": 17785
+        },
+        "thumb": {
+          "path": "v1/t/93aa5f2da0e44e5f.webp",
+          "sha256": "b325eed9c44b76905ec02b732412a31d49f0775887b3263b68f4bcb898623827",
+          "bytes": 8626
+        }
+      }
+    },
+    {
+      "id": "aa5fe03ccd1ce21d",
+      "theme": "ano-novo",
+      "name": "Ano novo 17",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-29T16:35:05.329Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/aa5fe03ccd1ce21d.webp",
+          "sha256": "aa5fe03ccd1ce21da6a5dfceaea0e172ba21fc484349e21794d256c8f652029c",
+          "bytes": 475728
+        },
+        "audio": {
+          "path": "v1/a/aa5fe03ccd1ce21d.ogg",
+          "sha256": "bbd5ad1c9c4e1f0a3c97c1eac1e4aa36a97cff87df25e31718ee7c9e5ea7da4a",
+          "bytes": 40485
+        },
+        "thumb": {
+          "path": "v1/t/aa5fe03ccd1ce21d.webp",
+          "sha256": "6902a5841adeba7503935c270aeb8fd48745fe88eb5fd5fdfdfb6471fe5cd0d9",
+          "bytes": 3922
+        }
+      }
+    },
+    {
+      "id": "6eca9ae48b9ea33d",
+      "theme": "ano-novo",
+      "name": "Ano novo 18",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-29T16:35:05.331Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/6eca9ae48b9ea33d.webp",
+          "sha256": "6eca9ae48b9ea33dc5a55966cba1a3adfea2fec3c1220c2496e0ee7af5c6abc5",
+          "bytes": 376230
+        },
+        "audio": {
+          "path": "v1/a/6eca9ae48b9ea33d.ogg",
+          "sha256": "cd26656a7588fa8e97f9b6f24b5a1612022756b2a96e5312dd6e7bb972b1dfb1",
+          "bytes": 37392
+        },
+        "thumb": {
+          "path": "v1/t/6eca9ae48b9ea33d.webp",
+          "sha256": "0bf5bcfa58b06bdd2d858001087ee15bbfc172896b5b0bf3a39076ed51913d49",
+          "bytes": 5572
+        }
+      }
+    },
+    {
+      "id": "461c5813f15d92b6",
+      "theme": "ano-novo",
+      "name": "Ano novo 19",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-29T16:35:05.335Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/461c5813f15d92b6.webp",
+          "sha256": "461c5813f15d92b67f58d39956c8dce6ea0c8070ba3d7b433704189f8d09f4a6",
+          "bytes": 362948
+        },
+        "audio": {
+          "path": "v1/a/461c5813f15d92b6.ogg",
+          "sha256": "153acd926c1df2d4c04ef14d84c304daefa3272e964371ab7a4470c2177b22d9",
+          "bytes": 45769
+        },
+        "thumb": {
+          "path": "v1/t/461c5813f15d92b6.webp",
+          "sha256": "48403359fa2252b82cb2c73f8e3bdfa035c6ebad5ecdabf8d53185cf6ad9f3c4",
+          "bytes": 2360
+        }
+      }
+    },
+    {
+      "id": "8421faca6b7934fe",
+      "theme": "ano-novo",
+      "name": "Ano novo 20",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-29T16:35:05.337Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/8421faca6b7934fe.webp",
+          "sha256": "8421faca6b7934fe16db1e118dd3ad304e7530d5141a7437be279c54dcf65d12",
+          "bytes": 366066
+        },
+        "audio": {
+          "path": "v1/a/8421faca6b7934fe.ogg",
+          "sha256": "9c43a7f645e722d89b382e95b9ad62184089b1c35fa4a759e36cb5b46c26d3c1",
+          "bytes": 36605
+        },
+        "thumb": {
+          "path": "v1/t/8421faca6b7934fe.webp",
+          "sha256": "4fd11e1a493373ee29f1126e6951b499e777b3b2751f107d7c7c41ba3567653f",
+          "bytes": 9360
         }
       }
     }
