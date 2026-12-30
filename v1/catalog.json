@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:35:30.377Z",
+  "updatedAt": "2026-12-30T20:50:54.868Z",
   "themes": [
     {
       "id": "ano-novo",
@@ -55,6 +55,15 @@
         "es": "K-pop"
       },
       "order": 3
+    },
+    {
+      "id": "boa-noite",
+      "name": {
+        "pt": "Boa noite",
+        "en": "Good night",
+        "es": "Buenas noches"
+      },
+      "order": 6
     }
   ],
   "stickers": [
@@ -4219,6 +4228,756 @@
           "path": "v1/t/8421faca6b7934fe.webp",
           "sha256": "4fd11e1a493373ee29f1126e6951b499e777b3b2751f107d7c7c41ba3567653f",
           "bytes": 9360
+        }
+      }
+    },
+    {
+      "id": "611f218e5f5a52cc",
+      "theme": "boa-noite",
+      "name": "Domingo à noite",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.852Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/611f218e5f5a52cc.webp",
+          "sha256": "611f218e5f5a52ccc1751d34d03d1c2d8d1fb56a218010bde6d6b6bd21f98bac",
+          "bytes": 8488
+        },
+        "audio": {
+          "path": "v1/a/611f218e5f5a52cc.ogg",
+          "sha256": "dc16345817842748a8abd9ba7e9945c6c1b4453938ac78680030393ab50990e7",
+          "bytes": 55947
+        },
+        "thumb": {
+          "path": "v1/t/611f218e5f5a52cc.webp",
+          "sha256": "b6c8352a2a39ea7b19bcc71346b33877751aabf8955b34ad21b7d3bf40e2a969",
+          "bytes": 4592
+        }
+      }
+    },
+    {
+      "id": "93115499a77f4bb4",
+      "theme": "boa-noite",
+      "name": "Cachorrinho no cobertor",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.853Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/93115499a77f4bb4.webp",
+          "sha256": "93115499a77f4bb4cc180586db4d116fbf696508b9d34b039d308b47d3e46150",
+          "bytes": 256220
+        },
+        "audio": {
+          "path": "v1/a/93115499a77f4bb4.ogg",
+          "sha256": "3f544360bac844dc4f8b555a0e53e2e5ad361766260c08ecdbd7a0e1a8c6bb67",
+          "bytes": 19876
+        },
+        "thumb": {
+          "path": "v1/t/93115499a77f4bb4.webp",
+          "sha256": "8e28a64ee8eabde38cbad20dd4bf52f213b58fba32cd05d2c718e0db666e4174",
+          "bytes": 4884
+        }
+      }
+    },
+    {
+      "id": "593820ed2d0eb0a0",
+      "theme": "boa-noite",
+      "name": "Pato dorminhoco",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.854Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/593820ed2d0eb0a0.webp",
+          "sha256": "593820ed2d0eb0a004c75ccc5f8266df12fbe4722ac456eb6e929538beea3ef6",
+          "bytes": 187786
+        },
+        "audio": {
+          "path": "v1/a/593820ed2d0eb0a0.ogg",
+          "sha256": "7d073f806e8642e7e3a3237372ca0109523883f634507436159c87d33bb2092d",
+          "bytes": 20540
+        },
+        "thumb": {
+          "path": "v1/t/593820ed2d0eb0a0.webp",
+          "sha256": "c4f7f9960217a20482308c159d0de755222c8cd93dffa54e24be97503f6da42b",
+          "bytes": 4284
+        }
+      }
+    },
+    {
+      "id": "b0fb8d8d431e5b41",
+      "theme": "boa-noite",
+      "name": "Dino dormindo Zzz",
+      "animated": false,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.854Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/b0fb8d8d431e5b41.webp",
+          "sha256": "b0fb8d8d431e5b416a61c8f223a46dc207801f3e4bbec0b51fe7f0ad69ba43fd",
+          "bytes": 68142
+        },
+        "audio": {
+          "path": "v1/a/b0fb8d8d431e5b41.ogg",
+          "sha256": "a5127394d633c3d41cb64c27380090c1062ce04239f21257e0e3c0c740ccaa0e",
+          "bytes": 18563
+        },
+        "thumb": {
+          "path": "v1/t/b0fb8d8d431e5b41.webp",
+          "sha256": "e5f0e6eb3d131d6fce9aee14120ed9af22a579bd4da3bac06aed71365d467462",
+          "bytes": 5172
+        }
+      }
+    },
+    {
+      "id": "d5d97dfaf7e18a99",
+      "theme": "boa-noite",
+      "name": "Carinho de boa noite",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.855Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/d5d97dfaf7e18a99.webp",
+          "sha256": "d5d97dfaf7e18a99f2fbafe95cb0601dd6caa0655f1789f1d92e5035581ab85d",
+          "bytes": 420134
+        },
+        "audio": {
+          "path": "v1/a/d5d97dfaf7e18a99.ogg",
+          "sha256": "4421ed148b028afb43d8a660206a805198371a5e60e09ff76a1b9372241bf69d",
+          "bytes": 23356
+        },
+        "thumb": {
+          "path": "v1/t/d5d97dfaf7e18a99.webp",
+          "sha256": "f8eaca47b524a04a3ccc46d7a5ef29fb6584c053acde93da55639091cb689512",
+          "bytes": 11992
+        }
+      }
+    },
+    {
+      "id": "53f83d2b597396d2",
+      "theme": "boa-noite",
+      "name": "Bom descanso!",
+      "animated": false,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.855Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/53f83d2b597396d2.webp",
+          "sha256": "53f83d2b597396d24aa689d006fd9f643f0dab2814da28c9d90e69d028cbabcf",
+          "bytes": 74340
+        },
+        "audio": {
+          "path": "v1/a/53f83d2b597396d2.ogg",
+          "sha256": "1b39e28c9d7df114b450d0d8cfb5fa2eeb9a5890304e28b12aa1cde2e278ef1c",
+          "bytes": 19016
+        },
+        "thumb": {
+          "path": "v1/t/53f83d2b597396d2.webp",
+          "sha256": "943c341d1770025d7cfdff7dcd880e57cd55e27bbd37342a03bcc8630847af03",
+          "bytes": 18124
+        }
+      }
+    },
+    {
+      "id": "7d7c64824edc7398",
+      "theme": "boa-noite",
+      "name": "Soneca no edredom",
+      "animated": false,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.855Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/7d7c64824edc7398.webp",
+          "sha256": "7d7c64824edc73989ba0a017a9c9524539e6a6897b24d7eac93bcdfce45b66c5",
+          "bytes": 87608
+        },
+        "audio": {
+          "path": "v1/a/7d7c64824edc7398.ogg",
+          "sha256": "6c8ed660e8112a9da3197853f5916c85b1f0bd981563ef78c007ce9d022fc148",
+          "bytes": 21294
+        },
+        "thumb": {
+          "path": "v1/t/7d7c64824edc7398.webp",
+          "sha256": "53baf42a1ecf5434eb2b7dedd4946f110b3a26ea963577848c2826abca1af335",
+          "bytes": 4026
+        }
+      }
+    },
+    {
+      "id": "f340fb6b2bfd9036",
+      "theme": "boa-noite",
+      "name": "Hora de dormir",
+      "animated": false,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.856Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/f340fb6b2bfd9036.webp",
+          "sha256": "f340fb6b2bfd9036ad3b54bda2438f5005adb48194c598d570429504497600cc",
+          "bytes": 64440
+        },
+        "audio": {
+          "path": "v1/a/f340fb6b2bfd9036.ogg",
+          "sha256": "7f65c74b2a3b9435fc81007c33a5d260dcefc029927b6eb6196268b2cdc4876c",
+          "bytes": 16022
+        },
+        "thumb": {
+          "path": "v1/t/f340fb6b2bfd9036.webp",
+          "sha256": "6ee2682be051ef8f49ee04cb941cd6e3c83a77842822cac2faa47c67a8c43ac3",
+          "bytes": 7942
+        }
+      }
+    },
+    {
+      "id": "7b45bd69e4a875ac",
+      "theme": "boa-noite",
+      "name": "Boa noite! Dorme com Deus",
+      "animated": false,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.856Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/7b45bd69e4a875ac.webp",
+          "sha256": "7b45bd69e4a875acd65f2a380c3e19fa903d46f6fa909acaf930c7b99abaa214",
+          "bytes": 69974
+        },
+        "audio": {
+          "path": "v1/a/7b45bd69e4a875ac.ogg",
+          "sha256": "d2ab9286c44b86d9349277a19d70b506d1b60ec812b78692e6dae5c0458dfe34",
+          "bytes": 19296
+        },
+        "thumb": {
+          "path": "v1/t/7b45bd69e4a875ac.webp",
+          "sha256": "f24b70412774b6e9c9d35ef391705eb5b44245d35237c1a98f73b198515bf637",
+          "bytes": 7776
+        }
+      }
+    },
+    {
+      "id": "702efa23d18aefc1",
+      "theme": "boa-noite",
+      "name": "Sem bateria",
+      "animated": false,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.856Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/702efa23d18aefc1.webp",
+          "sha256": "702efa23d18aefc1f6b329bf6976e855df767480b3908a824f437985fb6f9274",
+          "bytes": 11196
+        },
+        "audio": {
+          "path": "v1/a/702efa23d18aefc1.ogg",
+          "sha256": "33ebb7d4fae6fa7958fccbcfbab2a0bd462c246577234c3dc2c7403aaf2c70d0",
+          "bytes": 13626
+        },
+        "thumb": {
+          "path": "v1/t/702efa23d18aefc1.webp",
+          "sha256": "a6c22b4fa2b76eb467b49a85c8d5326653349a1026a936babae22051fdb9354e",
+          "bytes": 9338
+        }
+      }
+    },
+    {
+      "id": "d39809deaaec64e6",
+      "theme": "boa-noite",
+      "name": "Boa noite! Gatinho",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.857Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/d39809deaaec64e6.webp",
+          "sha256": "d39809deaaec64e60a9fa9627f3e4a6b14b4c40706a6623bd054179ffa70d0f8",
+          "bytes": 380110
+        },
+        "audio": {
+          "path": "v1/a/d39809deaaec64e6.ogg",
+          "sha256": "7105a6353219e0fcb0a796b3a90c5307239754b0592c855972d86c71c65fbeb7",
+          "bytes": 22912
+        },
+        "thumb": {
+          "path": "v1/t/d39809deaaec64e6.webp",
+          "sha256": "e087644a91c8d32cb1943826ef150d651861c4a9ea2d4f9302b7c7506dfce95e",
+          "bytes": 10246
+        }
+      }
+    },
+    {
+      "id": "56cea29a8e43ef28",
+      "theme": "boa-noite",
+      "name": "Bons sonhos! Capivara",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.858Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/56cea29a8e43ef28.webp",
+          "sha256": "56cea29a8e43ef2862f264fc8973197f6c1051b4d19a2ca686a78a80beb3257c",
+          "bytes": 313846
+        },
+        "audio": {
+          "path": "v1/a/56cea29a8e43ef28.ogg",
+          "sha256": "5b0e3711e3f8c29438cc4df99dff9ada40e9be15e1724687563a6dc4e8705466",
+          "bytes": 24497
+        },
+        "thumb": {
+          "path": "v1/t/56cea29a8e43ef28.webp",
+          "sha256": "320bbecb84bcbd4688ef6692d797c022fae6ea3c850b7b524cfef3663c5378c5",
+          "bytes": 8080
+        }
+      }
+    },
+    {
+      "id": "383c3acd6c70f1a8",
+      "theme": "boa-noite",
+      "name": "Fui dormir! Caramelo",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.858Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/383c3acd6c70f1a8.webp",
+          "sha256": "383c3acd6c70f1a8dcbb268047a4e535517dc261966c858ba47863117244eca0",
+          "bytes": 373822
+        },
+        "audio": {
+          "path": "v1/a/383c3acd6c70f1a8.ogg",
+          "sha256": "3c9fbea248f620d505c3f59217f7f6ccf1b6b4a1e87aaee9ceef3c91d6fa02a9",
+          "bytes": 18228
+        },
+        "thumb": {
+          "path": "v1/t/383c3acd6c70f1a8.webp",
+          "sha256": "827c3b7b417c6f758e3414db40db6e165d5d18f8c8dc0c0cb8ded50278d97816",
+          "bytes": 9408
+        }
+      }
+    },
+    {
+      "id": "2a56203d5eaaf275",
+      "theme": "boa-noite",
+      "name": "Modo avião · Boa noite!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.859Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/2a56203d5eaaf275.webp",
+          "sha256": "2a56203d5eaaf275ce7d21bb2139bd87a715c6468f8903609362efb91500df7b",
+          "bytes": 431092
+        },
+        "audio": {
+          "path": "v1/a/2a56203d5eaaf275.ogg",
+          "sha256": "7627905a09f02166decabcaab0270e8b5aceb352fc0eb142b1c397336df5027e",
+          "bytes": 22551
+        },
+        "thumb": {
+          "path": "v1/t/2a56203d5eaaf275.webp",
+          "sha256": "a5abec9c11e9486ffcd149d7bf8f84aea73e056ff5983a0c68fae8ebe15d9823",
+          "bytes": 11852
+        }
+      }
+    },
+    {
+      "id": "700df47cd313640d",
+      "theme": "boa-noite",
+      "name": "Bateria 1%",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.860Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/700df47cd313640d.webp",
+          "sha256": "700df47cd313640d36bc161634fc5be62b123d47a502ff824a79295021cc26ca",
+          "bytes": 269984
+        },
+        "audio": {
+          "path": "v1/a/700df47cd313640d.ogg",
+          "sha256": "5c89bcccde2c8e1a0b289c670ca87eb9f8cc2d5881925fed7f31397342a15390",
+          "bytes": 15031
+        },
+        "thumb": {
+          "path": "v1/t/700df47cd313640d.webp",
+          "sha256": "1d95d10997221ecc1458e5a01a5cfe4eb285d695368abb7aad8e54a746783854",
+          "bytes": 7588
+        }
+      }
+    },
+    {
+      "id": "440fed90af38aab3",
+      "theme": "boa-noite",
+      "name": "Durma bem! Ursinho",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.861Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/440fed90af38aab3.webp",
+          "sha256": "440fed90af38aab3339ab8ff508c22f9c3b650dcd34f8d10642cbe093776eb49",
+          "bytes": 354070
+        },
+        "audio": {
+          "path": "v1/a/440fed90af38aab3.ogg",
+          "sha256": "e12edd06ddc6656663eef01ab68f8e6f867329a33c4e567df0babf075006a906",
+          "bytes": 19960
+        },
+        "thumb": {
+          "path": "v1/t/440fed90af38aab3.webp",
+          "sha256": "0b3d5ca51b3a5c78a92672b369d414bf9c4bbfb655d1fcc6c6c7ed68223e4c28",
+          "bytes": 9038
+        }
+      }
+    },
+    {
+      "id": "149311697e510155",
+      "theme": "boa-noite",
+      "name": "Até amanhã! Pinguim",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.861Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/149311697e510155.webp",
+          "sha256": "149311697e5101555f3088cd2d0c2ff3cfede91c18428ff51e2bdb90fcd791a4",
+          "bytes": 366038
+        },
+        "audio": {
+          "path": "v1/a/149311697e510155.ogg",
+          "sha256": "4f482d6182a1844d2ee7777dcce400c0e9f2ac99fdacedebd15c8204cc1aacdf",
+          "bytes": 21286
+        },
+        "thumb": {
+          "path": "v1/t/149311697e510155.webp",
+          "sha256": "148193fb6ad40df4d57ce72b9af9b363fae23edd1bf0c7ffbf90849ec8b66658",
+          "bytes": 9188
+        }
+      }
+    },
+    {
+      "id": "a45fcac93caeeff8",
+      "theme": "boa-noite",
+      "name": "Desligando... Preguiça",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.862Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/a45fcac93caeeff8.webp",
+          "sha256": "a45fcac93caeeff82d70ad33db9fb83768081b87ecba552c83c81351f294e4b8",
+          "bytes": 436536
+        },
+        "audio": {
+          "path": "v1/a/a45fcac93caeeff8.ogg",
+          "sha256": "869bb557ee62f876d29dfc887ba70a50c490293502e5cab94e8926bf3aff96c2",
+          "bytes": 20529
+        },
+        "thumb": {
+          "path": "v1/t/a45fcac93caeeff8.webp",
+          "sha256": "1b735cf7c9281bea42128244782184ce9f7b1580b71f1bb50b9d0b179b853b21",
+          "bytes": 11812
+        }
+      }
+    },
+    {
+      "id": "abaad162dc2db982",
+      "theme": "boa-noite",
+      "name": "Boa noite! Dois gatinhos",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.863Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/abaad162dc2db982.webp",
+          "sha256": "abaad162dc2db982d35a5f70b35db530abe606a411d3717dbd45e86917ba761e",
+          "bytes": 344466
+        },
+        "audio": {
+          "path": "v1/a/abaad162dc2db982.ogg",
+          "sha256": "c924219a5ce4c641660445711b1b32c2240a46157b136fb906a01a780fa59acb",
+          "bytes": 23311
+        },
+        "thumb": {
+          "path": "v1/t/abaad162dc2db982.webp",
+          "sha256": "46cb77ab34cd5f6b795f630f4ba0ed7b9ccdf8f55cf060a27ca2f801f9fbc948",
+          "bytes": 9122
+        }
+      }
+    },
+    {
+      "id": "c9d64e2e9850eb01",
+      "theme": "boa-noite",
+      "name": "Partiu cama! Coelhinho",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.863Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/c9d64e2e9850eb01.webp",
+          "sha256": "c9d64e2e9850eb01bde9f4ee406d92092913de072e45fb228034fb247fbfc8d8",
+          "bytes": 359222
+        },
+        "audio": {
+          "path": "v1/a/c9d64e2e9850eb01.ogg",
+          "sha256": "142b12d3ec0b53d51ce37419d41e9c8944285da34ac739d728400045d397eaf4",
+          "bytes": 15681
+        },
+        "thumb": {
+          "path": "v1/t/c9d64e2e9850eb01.webp",
+          "sha256": "09438933b78d5c8b13199c2c142468a9bf2d84ec97744a53de14e6a6ffce51e1",
+          "bytes": 9408
+        }
+      }
+    },
+    {
+      "id": "8a76994ac04c0b1b",
+      "theme": "boa-noite",
+      "name": "Só mais 5 min...",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.864Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/8a76994ac04c0b1b.webp",
+          "sha256": "8a76994ac04c0b1b8fe27ed2bff32514490071415964a261241deb8639a812c5",
+          "bytes": 327488
+        },
+        "audio": {
+          "path": "v1/a/8a76994ac04c0b1b.ogg",
+          "sha256": "a3df6560a3ebbdb134f608800c91b74bfbd6610dfac239805cbf9113d3621eb2",
+          "bytes": 16474
+        },
+        "thumb": {
+          "path": "v1/t/8a76994ac04c0b1b.webp",
+          "sha256": "954e348422ef2b69d511d4e9423214d16705369a7dc499ad4b47229e990282db",
+          "bytes": 8746
+        }
+      }
+    },
+    {
+      "id": "450c6337f601879a",
+      "theme": "boa-noite",
+      "name": "Paz e descanso · Raposinha",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.864Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/450c6337f601879a.webp",
+          "sha256": "450c6337f601879aac0a7546a37fcd2311597724670e799c7c24677b006bfe78",
+          "bytes": 303976
+        },
+        "audio": {
+          "path": "v1/a/450c6337f601879a.ogg",
+          "sha256": "3caa733449b0bcac3a9efa40ee397e88eb34b820b5ef5c625513cd4e590cb1c3",
+          "bytes": 31879
+        },
+        "thumb": {
+          "path": "v1/t/450c6337f601879a.webp",
+          "sha256": "fbb4e8b2886085d383fbd12f2f0619ee32aa194297ceaedc61e7acd77289abb1",
+          "bytes": 8728
+        }
+      }
+    },
+    {
+      "id": "44546a1808ac2984",
+      "theme": "boa-noite",
+      "name": "Boa noite! Lua sorridente",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.865Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/44546a1808ac2984.webp",
+          "sha256": "44546a1808ac298491529805b74b6835caab2a1ef53215502409dba573d45b0d",
+          "bytes": 311810
+        },
+        "audio": {
+          "path": "v1/a/44546a1808ac2984.ogg",
+          "sha256": "d5fc3326b88beef373629ddbeebc948d047006dec67fd9a567c7ed4f5fa216ed",
+          "bytes": 20232
+        },
+        "thumb": {
+          "path": "v1/t/44546a1808ac2984.webp",
+          "sha256": "0c4a7dc14d9832dcb13fc6068fb64a90f5e043e6f38acc012618fd6411c6d525",
+          "bytes": 8146
+        }
+      }
+    },
+    {
+      "id": "db32498138c8a2c6",
+      "theme": "boa-noite",
+      "name": "Amanhã tem mais! Hamster",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.866Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/db32498138c8a2c6.webp",
+          "sha256": "db32498138c8a2c628f950c3134eef3072793613bf2448b6d07c55f1e5b2fd02",
+          "bytes": 432350
+        },
+        "audio": {
+          "path": "v1/a/db32498138c8a2c6.ogg",
+          "sha256": "18da2d9d7d0418670fd5d87275514ce4ba46ccbeab1576239c13c5394fc45832",
+          "bytes": 22598
+        },
+        "thumb": {
+          "path": "v1/t/db32498138c8a2c6.webp",
+          "sha256": "93b7bfa8912a04a155c6d63da09e2e27f5b675b45589652a96c864df39e428e1",
+          "bytes": 10720
+        }
+      }
+    },
+    {
+      "id": "a18004938d0aa39c",
+      "theme": "boa-noite",
+      "name": "Offline · Boa noite!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.866Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/a18004938d0aa39c.webp",
+          "sha256": "a18004938d0aa39c9e511995dd8269762cc03fab2e3c503346ae4ee4a5c00fcc",
+          "bytes": 174436
+        },
+        "audio": {
+          "path": "v1/a/a18004938d0aa39c.ogg",
+          "sha256": "3455604c5c1e4907836f22e1cc85a91acd128274b4845385302b7e108710dc3a",
+          "bytes": 15389
+        },
+        "thumb": {
+          "path": "v1/t/a18004938d0aa39c.webp",
+          "sha256": "3c170a4b319e7c1c794a0dad1b3c35f2f49ebb9935b6d5a8641fcabb6fec7de5",
+          "bytes": 6626
+        }
+      }
+    },
+    {
+      "id": "dc84eecf2edb4295",
+      "theme": "boa-noite",
+      "name": "Recarregando... Robozinho",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.866Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/dc84eecf2edb4295.webp",
+          "sha256": "dc84eecf2edb4295fc97b28477326cc70a2493f6c3691b6293e9c40b17a0c286",
+          "bytes": 185748
+        },
+        "audio": {
+          "path": "v1/a/dc84eecf2edb4295.ogg",
+          "sha256": "6ca0e30e922b701fb5de807ab1f1348f757a47759f6481269eb96219d3e88a1d",
+          "bytes": 20101
+        },
+        "thumb": {
+          "path": "v1/t/dc84eecf2edb4295.webp",
+          "sha256": "a3d06a982b44cfc41fc9081483fa6bfc7c45252fe1fa1f2721ec80bdd0b9ef14",
+          "bytes": 6166
+        }
+      }
+    },
+    {
+      "id": "f588927823cd4149",
+      "theme": "boa-noite",
+      "name": "Bons sonhos! Nuvem",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.867Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/f588927823cd4149.webp",
+          "sha256": "f588927823cd41492a1ffddc8f1406deaa48cc149183f6e31677c44503e854c9",
+          "bytes": 164760
+        },
+        "audio": {
+          "path": "v1/a/f588927823cd4149.ogg",
+          "sha256": "001213aad6aac0b08717b1abe26ee3b947b7503ea5f612b22a6d1ab2e06a4a8a",
+          "bytes": 19516
+        },
+        "thumb": {
+          "path": "v1/t/f588927823cd4149.webp",
+          "sha256": "e67606131d5d110cf0939975b4a21d56d735356a0f7c7f6bfbb4cb82b4f0a2fb",
+          "bytes": 6160
+        }
+      }
+    },
+    {
+      "id": "222c554286dfea1c",
+      "theme": "boa-noite",
+      "name": "Noite leve! Chá da noite",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.867Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/222c554286dfea1c.webp",
+          "sha256": "222c554286dfea1c018e4d2ec2df7e0a70b32f614d0941ade17391654392a084",
+          "bytes": 165810
+        },
+        "audio": {
+          "path": "v1/a/222c554286dfea1c.ogg",
+          "sha256": "23e74a518fa79806fa06904d2454b3e65ca0aacb2b9f4d0e1a44213439f13a10",
+          "bytes": 20811
+        },
+        "thumb": {
+          "path": "v1/t/222c554286dfea1c.webp",
+          "sha256": "0a8b89b4603f72472b6df3af909e91687dac37fa32bac783c60412c99080b95d",
+          "bytes": 5214
+        }
+      }
+    },
+    {
+      "id": "45f553d069c70080",
+      "theme": "boa-noite",
+      "name": "Boa noite! Céu estrelado",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.868Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/45f553d069c70080.webp",
+          "sha256": "45f553d069c70080ff671fece2c43ed859ddb6ee4141ba4c18442c4c6e55be24",
+          "bytes": 118552
+        },
+        "audio": {
+          "path": "v1/a/45f553d069c70080.ogg",
+          "sha256": "1da832d5f74a56be8b5d4c536112fd8267e1e2f50f0b4aff2bbf3be967f0580b",
+          "bytes": 29547
+        },
+        "thumb": {
+          "path": "v1/t/45f553d069c70080.webp",
+          "sha256": "207fed9b2e0a476a64212c11bee9c39729cf7d7d557b4bcddea731ff25a281b5",
+          "bytes": 4596
+        }
+      }
+    },
+    {
+      "id": "a959a53fee96f80d",
+      "theme": "boa-noite",
+      "name": "Apaguei! Estrelinha",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-30T20:50:54.868Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/a959a53fee96f80d.webp",
+          "sha256": "a959a53fee96f80d152daee561dbec3d91f0480c2ade5dfb51fd23ddd0e64cf7",
+          "bytes": 211100
+        },
+        "audio": {
+          "path": "v1/a/a959a53fee96f80d.ogg",
+          "sha256": "d7b52ddf4b803ed1f76a7efe96c1b88183e22fa9cb97cc3af7abb8c315d1373b",
+          "bytes": 17772
+        },
+        "thumb": {
+          "path": "v1/t/a959a53fee96f80d.webp",
+          "sha256": "7d5b32cde434edd218e1d98b84e6d7e6f223bd2a5710a022d4be08c984920a16",
+          "bytes": 5758
         }
       }
     }
