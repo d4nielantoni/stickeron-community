@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T20:50:54.868Z",
+  "updatedAt": "2026-12-31T15:24:30.438Z",
   "themes": [
     {
       "id": "ano-novo",
@@ -4978,6 +4978,756 @@
           "path": "v1/t/a959a53fee96f80d.webp",
           "sha256": "7d5b32cde434edd218e1d98b84e6d7e6f223bd2a5710a022d4be08c984920a16",
           "bytes": 5758
+        }
+      }
+    },
+    {
+      "id": "12c03c6c8e97a29c",
+      "theme": "bom-dia",
+      "name": "Foco, fé e força",
+      "animated": false,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.398Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/12c03c6c8e97a29c.webp",
+          "sha256": "12c03c6c8e97a29c4d759650db053be9e815513f78bc1a2ce163298614c7cb2a",
+          "bytes": 33670
+        },
+        "audio": {
+          "path": "v1/a/12c03c6c8e97a29c.ogg",
+          "sha256": "641277376a9d62f6fd14072a5b6c21882ae11a369c3c3063b439b224264bb18c",
+          "bytes": 13709
+        },
+        "thumb": {
+          "path": "v1/t/12c03c6c8e97a29c.webp",
+          "sha256": "3769829b94ce90b5255bdf85287e359e16c718fc99a06dc3f4f88a7df8a9afb7",
+          "bytes": 8258
+        }
+      }
+    },
+    {
+      "id": "dd53ab2a962c3a3b",
+      "theme": "bom-dia",
+      "name": "Macaquinho no nascer do sol",
+      "animated": false,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.399Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/dd53ab2a962c3a3b.webp",
+          "sha256": "dd53ab2a962c3a3b92e0fa0f98d372bc00d90c61cd2bf10bd7fe308c14cd10ae",
+          "bytes": 97382
+        },
+        "audio": {
+          "path": "v1/a/dd53ab2a962c3a3b.ogg",
+          "sha256": "02ba15d9514310c3c5ff8dcb7a6db665bd72bcd6061495d9b93e73367d7fa343",
+          "bytes": 13671
+        },
+        "thumb": {
+          "path": "v1/t/dd53ab2a962c3a3b.webp",
+          "sha256": "c1f26bbb51dca53f3828856f12294ff5df521ad06094d2dae757dd718b753a81",
+          "bytes": 4876
+        }
+      }
+    },
+    {
+      "id": "47ddc538cb9ea199",
+      "theme": "bom-dia",
+      "name": "Bom dia! Gatinho com café",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.400Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/47ddc538cb9ea199.webp",
+          "sha256": "47ddc538cb9ea1996daaef6617890440cafb087c21b2246eefdd23ea7309fe60",
+          "bytes": 448838
+        },
+        "audio": {
+          "path": "v1/a/47ddc538cb9ea199.ogg",
+          "sha256": "d27945dd0335999d0dc6b6db6a755a1094533ec6f785e4f681cc160e23a4c691",
+          "bytes": 14831
+        },
+        "thumb": {
+          "path": "v1/t/47ddc538cb9ea199.webp",
+          "sha256": "3628a9a2a72572eef647cf140a7f1a848653e0b9fee58c11d713d4828d646787",
+          "bytes": 8860
+        }
+      }
+    },
+    {
+      "id": "afc560faf3c9a695",
+      "theme": "bom-dia",
+      "name": "Bom dia! Capivara no café",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.401Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/afc560faf3c9a695.webp",
+          "sha256": "afc560faf3c9a6953eae7df237981b140b0f38b9c97d71b5ab5cd503a0b12749",
+          "bytes": 439456
+        },
+        "audio": {
+          "path": "v1/a/afc560faf3c9a695.ogg",
+          "sha256": "b993bf5f993a32183f858697cefc7e5be13d061085c2e3b88705bb3fab64f8c1",
+          "bytes": 14024
+        },
+        "thumb": {
+          "path": "v1/t/afc560faf3c9a695.webp",
+          "sha256": "6cc6f27a3533761d7ce42f0c94c0937e06e178575ecb73c864024566d6a50482",
+          "bytes": 7040
+        }
+      }
+    },
+    {
+      "id": "8e7610b08b64a484",
+      "theme": "bom-dia",
+      "name": "Acordei! Caramelo",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.402Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/8e7610b08b64a484.webp",
+          "sha256": "8e7610b08b64a484f52f2f878fcf2b3688c82611d88543739da0f13e681d0811",
+          "bytes": 462914
+        },
+        "audio": {
+          "path": "v1/a/8e7610b08b64a484.ogg",
+          "sha256": "d96179cb23dc26a28f4ae38cd71b75f23653479bce5a87924411f60ad74a96ea",
+          "bytes": 10509
+        },
+        "thumb": {
+          "path": "v1/t/8e7610b08b64a484.webp",
+          "sha256": "c8c689b82a5ed1af852d6b1fd04b7af32e8f00dbe07b244cffca0bd97010c3da",
+          "bytes": 9794
+        }
+      }
+    },
+    {
+      "id": "03d34ab785d396e4",
+      "theme": "bom-dia",
+      "name": "Café primeiro! Corujinha",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.403Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/03d34ab785d396e4.webp",
+          "sha256": "03d34ab785d396e45c455545bf8b57d709f96518f0c4c8527a8107eb1bffa477",
+          "bytes": 463058
+        },
+        "audio": {
+          "path": "v1/a/03d34ab785d396e4.ogg",
+          "sha256": "fe8a8c8bda7529360eb382788a56bc6c53cb71a115d0a84a80e0f86c4d7fe456",
+          "bytes": 17080
+        },
+        "thumb": {
+          "path": "v1/t/03d34ab785d396e4.webp",
+          "sha256": "5ac7855cd275db59845572cba41e61ef98f23d6cf6a64cb19a254bd7d4ebd61f",
+          "bytes": 9614
+        }
+      }
+    },
+    {
+      "id": "4e808897fe7a79db",
+      "theme": "bom-dia",
+      "name": "Que dia lindo! Pinguim",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.404Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/4e808897fe7a79db.webp",
+          "sha256": "4e808897fe7a79dbd60fcc45b6333470c8fde797b0b0b5c7f62365bda9a8c57a",
+          "bytes": 484510
+        },
+        "audio": {
+          "path": "v1/a/4e808897fe7a79db.ogg",
+          "sha256": "c028c9ecacd3b0704f74749194561e777eb7b04ecb963df2a2a7f2fd8d4584b6",
+          "bytes": 11339
+        },
+        "thumb": {
+          "path": "v1/t/4e808897fe7a79db.webp",
+          "sha256": "5035ed6c472e70382b6f9007d089ea0dcc6d01b1c10795512d27fe37b77ca26c",
+          "bytes": 9264
+        }
+      }
+    },
+    {
+      "id": "2ee071dc963a19f4",
+      "theme": "bom-dia",
+      "name": "Bom dia! Ursinho com mel",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.405Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/2ee071dc963a19f4.webp",
+          "sha256": "2ee071dc963a19f4bac45c4ab9610d56419f69c180b874f5fd6adbf27932943d",
+          "bytes": 461208
+        },
+        "audio": {
+          "path": "v1/a/2ee071dc963a19f4.ogg",
+          "sha256": "4404eb0549d10b376535cb770b0a1c0360cc4434afedb1464950c7b23b8ff87d",
+          "bytes": 14174
+        },
+        "thumb": {
+          "path": "v1/t/2ee071dc963a19f4.webp",
+          "sha256": "3ae0e8b28d4f858ff11eaf98e533710239ea7d487af7e03a7bd7027b814a9734",
+          "bytes": 7180
+        }
+      }
+    },
+    {
+      "id": "6de59da84a426407",
+      "theme": "bom-dia",
+      "name": "Sem pressa... Preguiça",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.406Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/6de59da84a426407.webp",
+          "sha256": "6de59da84a42640709c19b962a03dde4ee398094cf1da2d897aaf09a9cf96a27",
+          "bytes": 423098
+        },
+        "audio": {
+          "path": "v1/a/6de59da84a426407.ogg",
+          "sha256": "647e7c76753235165d9226e686c19ee2adc49b85f2f37eab08573055ac5364f2",
+          "bytes": 13912
+        },
+        "thumb": {
+          "path": "v1/t/6de59da84a426407.webp",
+          "sha256": "4e3a1f9222f3dfdc2f594ef21ed17d904b732b036f81ab2f73370139e6edc4f9",
+          "bytes": 12186
+        }
+      }
+    },
+    {
+      "id": "60e4853c85d3f3aa",
+      "theme": "bom-dia",
+      "name": "Bom dia! Dois gatinhos",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.407Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/60e4853c85d3f3aa.webp",
+          "sha256": "60e4853c85d3f3aa30d4d0e2ccb818ad73c902f0b9a9697cd40635f000b4a29a",
+          "bytes": 463454
+        },
+        "audio": {
+          "path": "v1/a/60e4853c85d3f3aa.ogg",
+          "sha256": "03e66cd25c3de28d1175c184d2335ad799b335535c94f4a772ae6ec279e2bbb2",
+          "bytes": 12747
+        },
+        "thumb": {
+          "path": "v1/t/60e4853c85d3f3aa.webp",
+          "sha256": "653659c8ebc5196270c383af54020cbd18829ae0016f29bfec1ee1a9fde371cc",
+          "bytes": 8214
+        }
+      }
+    },
+    {
+      "id": "1718dc307e53e19d",
+      "theme": "bom-dia",
+      "name": "Bora vencer! Coelhinho",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.408Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/1718dc307e53e19d.webp",
+          "sha256": "1718dc307e53e19d02a7a651b09d2526c406fe60d3d82e10545a68d019bca73e",
+          "bytes": 450196
+        },
+        "audio": {
+          "path": "v1/a/1718dc307e53e19d.ogg",
+          "sha256": "1e45e5e9bdf171ced2eade59d175f98c216cc3d5ffb3d9ad395396d44662600b",
+          "bytes": 10926
+        },
+        "thumb": {
+          "path": "v1/t/1718dc307e53e19d.webp",
+          "sha256": "5c529ad22e4102d81d2c24f2cf5728f5df72f890bf4baf95b5aa2c71f79392c3",
+          "bytes": 8022
+        }
+      }
+    },
+    {
+      "id": "9a32b253a286c4a1",
+      "theme": "bom-dia",
+      "name": "Paz e luz! Raposinha",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.409Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/9a32b253a286c4a1.webp",
+          "sha256": "9a32b253a286c4a14724a2b4a0632afa012d9a7ba25d63034d74a3c8bfd0efd8",
+          "bytes": 446012
+        },
+        "audio": {
+          "path": "v1/a/9a32b253a286c4a1.ogg",
+          "sha256": "c8b141545eeb64a440b1ea4a4b89a0864a300a1fd13618c402d43613221fd43f",
+          "bytes": 12451
+        },
+        "thumb": {
+          "path": "v1/t/9a32b253a286c4a1.webp",
+          "sha256": "cc2ce701d67383ec61807f6b5077c2909a91c30b0d79aa7815aa9ae42971ed39",
+          "bytes": 8888
+        }
+      }
+    },
+    {
+      "id": "c759921ce4fa7aac",
+      "theme": "bom-dia",
+      "name": "Bora brilhar! Girassol",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.410Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/c759921ce4fa7aac.webp",
+          "sha256": "c759921ce4fa7aac3b05a0097e01e784abffdc14133cbf7b900b3bccb486d759",
+          "bytes": 425212
+        },
+        "audio": {
+          "path": "v1/a/c759921ce4fa7aac.ogg",
+          "sha256": "e7745a76df1b8701d4abde4d3348acfbe610ef8f0bd622a607cee45545858cbe",
+          "bytes": 10068
+        },
+        "thumb": {
+          "path": "v1/t/c759921ce4fa7aac.webp",
+          "sha256": "16445bc00113da19ea14799654e546145214e5d1b8b7595917ea9fc1f35c51d7",
+          "bytes": 7556
+        }
+      }
+    },
+    {
+      "id": "634e2f915bdb2a9b",
+      "theme": "bom-dia",
+      "name": "Sorria! Filhotinho",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.411Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/634e2f915bdb2a9b.webp",
+          "sha256": "634e2f915bdb2a9bc89598912bf4f0fcfaeb049e1bb1d674b3d45fef335c1518",
+          "bytes": 425056
+        },
+        "audio": {
+          "path": "v1/a/634e2f915bdb2a9b.ogg",
+          "sha256": "0c9b7efb95769c460b7e41ff39b2a74503878b6661974b5d996b22e435fe4e5c",
+          "bytes": 16073
+        },
+        "thumb": {
+          "path": "v1/t/634e2f915bdb2a9b.webp",
+          "sha256": "06d0786faa2fb3a546c261d69e3df296ee16bae5b94b38985822ebb52b8c6d07",
+          "bytes": 10354
+        }
+      }
+    },
+    {
+      "id": "c977ecc200068ed7",
+      "theme": "bom-dia",
+      "name": "Dia abençoado! Borboleta",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.412Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/c977ecc200068ed7.webp",
+          "sha256": "c977ecc200068ed7452148104d76bf360298eb470bfb310d40d7228cf8cc5e0b",
+          "bytes": 429580
+        },
+        "audio": {
+          "path": "v1/a/c977ecc200068ed7.ogg",
+          "sha256": "c8afa11f0167bb03b9602de9df67b3a43a3129b80c2e4eb4c5290c977ae17e66",
+          "bytes": 14981
+        },
+        "thumb": {
+          "path": "v1/t/c977ecc200068ed7.webp",
+          "sha256": "1749943a548122f60a1b108640cc09afb9965e1b2bf13c5f020866e5ef51f82e",
+          "bytes": 10632
+        }
+      }
+    },
+    {
+      "id": "e353bbbc1461059c",
+      "theme": "bom-dia",
+      "name": "Energia total! Tucano",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.413Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/e353bbbc1461059c.webp",
+          "sha256": "e353bbbc1461059c7e315933a2cb9a38be19408f707d315c1e6b5949f5cb1f39",
+          "bytes": 445148
+        },
+        "audio": {
+          "path": "v1/a/e353bbbc1461059c.ogg",
+          "sha256": "d0330f4fe4e6941f44f9aa572d68ae923efa39cbb90a3f58ae50b62a2d5254da",
+          "bytes": 12247
+        },
+        "thumb": {
+          "path": "v1/t/e353bbbc1461059c.webp",
+          "sha256": "6f21d1fd7affbd638b7b574714ced1f8ec7dce6833ed1c09a2bcd8e9cf694a17",
+          "bytes": 12792
+        }
+      }
+    },
+    {
+      "id": "0284af68c07c7f9f",
+      "theme": "bom-dia",
+      "name": "Sol sorridente · Bom dia!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.414Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/0284af68c07c7f9f.webp",
+          "sha256": "0284af68c07c7f9fe98f134619d651c19e437cf800ad11f59c5d30f9c9fcf4ac",
+          "bytes": 223720
+        },
+        "audio": {
+          "path": "v1/a/0284af68c07c7f9f.ogg",
+          "sha256": "1f5e8aaf03d2edd819ba4342cd09b0a170d2a43edcd978c1b1ff90e56cead09b",
+          "bytes": 13883
+        },
+        "thumb": {
+          "path": "v1/t/0284af68c07c7f9f.webp",
+          "sha256": "3e668652ce610722fa818c8ad20e7d9b350be714ae4bf361339c66609a5cd103",
+          "bytes": 5828
+        }
+      }
+    },
+    {
+      "id": "030fc7186b699798",
+      "theme": "bom-dia",
+      "name": "Café quentinho · Bom dia!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.415Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/030fc7186b699798.webp",
+          "sha256": "030fc7186b69979872953ed1f10a0e19c480dfb441b85ee6f9f4275dcf1db255",
+          "bytes": 131138
+        },
+        "audio": {
+          "path": "v1/a/030fc7186b699798.ogg",
+          "sha256": "2f477f42c1300601657b4e185c4065ef3f731dfdaa6158bed40356e30717ceb2",
+          "bytes": 16213
+        },
+        "thumb": {
+          "path": "v1/t/030fc7186b699798.webp",
+          "sha256": "59edf03487108ecd4d2c882c462597ce4ba26379b7ef1b0bc282b045ad2ec12e",
+          "bytes": 5702
+        }
+      }
+    },
+    {
+      "id": "547ddfe8ce6604de",
+      "theme": "bom-dia",
+      "name": "Modo dia · Bom dia!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.416Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/547ddfe8ce6604de.webp",
+          "sha256": "547ddfe8ce6604defc899e845321de4b8b0596ec39683933267bf6b4406b262a",
+          "bytes": 107900
+        },
+        "audio": {
+          "path": "v1/a/547ddfe8ce6604de.ogg",
+          "sha256": "fef9cf3781b6dac1b1be7c58cce8e79400363c49f1a2ebe28ea58da13a06b6f8",
+          "bytes": 9925
+        },
+        "thumb": {
+          "path": "v1/t/547ddfe8ce6604de.webp",
+          "sha256": "6b1083230d7a62c8bdb38b926a73148fd5f977fa09d96e7d1c7d1cd4f04181e6",
+          "bytes": 6142
+        }
+      }
+    },
+    {
+      "id": "f1db53323d49a6b6",
+      "theme": "bom-dia",
+      "name": "Bateria 100% · Bom dia!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.417Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/f1db53323d49a6b6.webp",
+          "sha256": "f1db53323d49a6b602d5346ca73cc9a6efabc4649d0947639eeed6f80220b88f",
+          "bytes": 133128
+        },
+        "audio": {
+          "path": "v1/a/f1db53323d49a6b6.ogg",
+          "sha256": "9ce9b35a1a064d052b6c4906d61c5a81ace8cd3d3698a7b5791e6929ab84225e",
+          "bytes": 10633
+        },
+        "thumb": {
+          "path": "v1/t/f1db53323d49a6b6.webp",
+          "sha256": "debd12ded9de07daeb24b8d5e6be213a7fb495364b0b65c527206ab749bd40b8",
+          "bytes": 6138
+        }
+      }
+    },
+    {
+      "id": "5449ce38c59ca0db",
+      "theme": "bom-dia",
+      "name": "Robozinho · Bom dia!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.418Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/5449ce38c59ca0db.webp",
+          "sha256": "5449ce38c59ca0dbddc5ebc6cb55b1bc82514c7a113c6f21faa85eb4e31b025b",
+          "bytes": 165944
+        },
+        "audio": {
+          "path": "v1/a/5449ce38c59ca0db.ogg",
+          "sha256": "1a6af4708b40f9cf0b18999ee28ef6e5cc244fc81e4ee20ad183c3204a32d74b",
+          "bytes": 12609
+        },
+        "thumb": {
+          "path": "v1/t/5449ce38c59ca0db.webp",
+          "sha256": "75607ac70a34c5501f8ad95a4f19b9062159bcf434d0b87c695109ce677ed53f",
+          "bytes": 5992
+        }
+      }
+    },
+    {
+      "id": "238b80fdba7dfc9c",
+      "theme": "bom-dia",
+      "name": "Nuvem do amanhecer · Dia lindo!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.419Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/238b80fdba7dfc9c.webp",
+          "sha256": "238b80fdba7dfc9cf8976fac4a7a317352c56d5c9b041ad03e8355a5550f2820",
+          "bytes": 130526
+        },
+        "audio": {
+          "path": "v1/a/238b80fdba7dfc9c.ogg",
+          "sha256": "cd309db307ad95ed77c15f1707065e41d9b2d10b9aec966cd030f62e8aca6620",
+          "bytes": 11834
+        },
+        "thumb": {
+          "path": "v1/t/238b80fdba7dfc9c.webp",
+          "sha256": "5e3ccd477edad8bba55283ca8506003a3c2cf2839a5cc57c2ad1804e4ece7ddd",
+          "bytes": 5186
+        }
+      }
+    },
+    {
+      "id": "51c9bec0bf1daaa4",
+      "theme": "bom-dia",
+      "name": "Despertador · Acorda!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.420Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/51c9bec0bf1daaa4.webp",
+          "sha256": "51c9bec0bf1daaa4c09e777cdf5fa2f2c7f1a2628f358777545efcab9acd2619",
+          "bytes": 206462
+        },
+        "audio": {
+          "path": "v1/a/51c9bec0bf1daaa4.ogg",
+          "sha256": "e53dc00f7219c45abc3ea52ebb5ec8864d44c9a5884088aef9983c82b82214ea",
+          "bytes": 10144
+        },
+        "thumb": {
+          "path": "v1/t/51c9bec0bf1daaa4.webp",
+          "sha256": "d74ae3e0beca374f7d3b6da59404ebaf374fe9a7e6a445ff957b2d9122108157",
+          "bytes": 6726
+        }
+      }
+    },
+    {
+      "id": "9120033b38a66927",
+      "theme": "bom-dia",
+      "name": "Nascer do sol · Bom dia!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.421Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/9120033b38a66927.webp",
+          "sha256": "9120033b38a669272cf7890d9c6eb0535942db1df544d10a48bccf5ff7ccfc4f",
+          "bytes": 131128
+        },
+        "audio": {
+          "path": "v1/a/9120033b38a66927.ogg",
+          "sha256": "1157215afbb9dae89e26c33ff5fc3843d93e1f92553a9a1c2baebab495d19060",
+          "bytes": 15330
+        },
+        "thumb": {
+          "path": "v1/t/9120033b38a66927.webp",
+          "sha256": "00a6f20dcb58a399b2f40a14f8584ec413baa0347ce944ae01ab8a86d45e9481",
+          "bytes": 4122
+        }
+      }
+    },
+    {
+      "id": "b461629ea90789ed",
+      "theme": "bom-dia",
+      "name": "Estrelinha · Brilha hoje!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.422Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/b461629ea90789ed.webp",
+          "sha256": "b461629ea90789ed3d89c1d1e01ef5f94360bf86dbe20823d1df26e2f4b1783e",
+          "bytes": 153892
+        },
+        "audio": {
+          "path": "v1/a/b461629ea90789ed.ogg",
+          "sha256": "44939b6c8230c442f7953e621e0034c66c01a8b3a1f416828dd5cdd6037fdf97",
+          "bytes": 9925
+        },
+        "thumb": {
+          "path": "v1/t/b461629ea90789ed.webp",
+          "sha256": "39e681e16c772483ba08ed1fff67ab82b3cb4558160a50edf1131f1894811618",
+          "bytes": 6302
+        }
+      }
+    },
+    {
+      "id": "3c1168f7eb106d5c",
+      "theme": "bom-dia",
+      "name": "Arco-íris · Um ótimo dia!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.423Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/3c1168f7eb106d5c.webp",
+          "sha256": "3c1168f7eb106d5c185afa70312e137db6b6f8ddad26722788c05f301bb8344f",
+          "bytes": 191050
+        },
+        "audio": {
+          "path": "v1/a/3c1168f7eb106d5c.ogg",
+          "sha256": "c5899b5e0eeab513559f210b68e5c1781a73437a0b4a61db97c2a3b9709baeda",
+          "bytes": 13100
+        },
+        "thumb": {
+          "path": "v1/t/3c1168f7eb106d5c.webp",
+          "sha256": "e91bcd3c3a39bd163b3274261426daeac3d754d658d45e797f0dc9390ad81a09",
+          "bytes": 6746
+        }
+      }
+    },
+    {
+      "id": "2aea8b806b1e907f",
+      "theme": "bom-dia",
+      "name": "Café da manhã · Bom dia!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.424Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/2aea8b806b1e907f.webp",
+          "sha256": "2aea8b806b1e907f298da1e1ddd4fd293f36ebe4c391d5f196a5f6a50abdfbfa",
+          "bytes": 126550
+        },
+        "audio": {
+          "path": "v1/a/2aea8b806b1e907f.ogg",
+          "sha256": "cd2a17a93ecd0fe161712e656ad292210cd01bc43f83e933475c2a3e45c82ea3",
+          "bytes": 14647
+        },
+        "thumb": {
+          "path": "v1/t/2aea8b806b1e907f.webp",
+          "sha256": "833db6e7dd4d3c43cba4e9bb45a9ac166a33fe6ffe1f3c33fdef3eaadc74dc62",
+          "bytes": 5472
+        }
+      }
+    },
+    {
+      "id": "13f923b51728163e",
+      "theme": "bom-dia",
+      "name": "Com carinho · Bom dia!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.425Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/13f923b51728163e.webp",
+          "sha256": "13f923b51728163e1fe76e7854144c50a859affb83aa262e37689c78758ee576",
+          "bytes": 118124
+        },
+        "audio": {
+          "path": "v1/a/13f923b51728163e.ogg",
+          "sha256": "b8db961e65655b2a7f219481e739470ef3f687c503a90567de72588b2f7b7ebf",
+          "bytes": 10903
+        },
+        "thumb": {
+          "path": "v1/t/13f923b51728163e.webp",
+          "sha256": "8cc7b8c380adf0283782ff57e418a394d8db05e66879b5ebf314233b172a2ca7",
+          "bytes": 5688
+        }
+      }
+    },
+    {
+      "id": "ac9d559fff58d752",
+      "theme": "bom-dia",
+      "name": "Carregando café · Bom dia!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.426Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/ac9d559fff58d752.webp",
+          "sha256": "ac9d559fff58d752765dfe264d55d19c96a28858f87a86399708ba6cab11b6c7",
+          "bytes": 50436
+        },
+        "audio": {
+          "path": "v1/a/ac9d559fff58d752.ogg",
+          "sha256": "82f194fce4d56700be8f32c6de6a80ae0bea28edd55b3a43b16b5cc4e758fa85",
+          "bytes": 14821
+        },
+        "thumb": {
+          "path": "v1/t/ac9d559fff58d752.webp",
+          "sha256": "c422d1ad508021e027b696ac603c1b85aeeb0b16844963c649e7dd56a9196fa9",
+          "bytes": 5966
+        }
+      }
+    },
+    {
+      "id": "2a6c2889d31f1037",
+      "theme": "bom-dia",
+      "name": "Foguetinho · Partiu!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2026-12-31T15:24:30.427Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/2a6c2889d31f1037.webp",
+          "sha256": "2a6c2889d31f10373aee8d69beaa84b190df39e526a0bf9fe34f8eec6ae32b6b",
+          "bytes": 151174
+        },
+        "audio": {
+          "path": "v1/a/2a6c2889d31f1037.ogg",
+          "sha256": "fe600e4d534772a02ab7144ad4a9118ae77ba016f0e232e9d15a37bc7fc3a2e6",
+          "bytes": 11705
+        },
+        "thumb": {
+          "path": "v1/t/2a6c2889d31f1037.webp",
+          "sha256": "21eef6e8fc1e705580f24ab0be6fc138e7c48e8a1990243ebf6e0d5ac03e01fb",
+          "bytes": 5338
         }
       }
     }
