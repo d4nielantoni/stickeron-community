@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T15:24:30.438Z",
+  "updatedAt": "2027-01-02T03:59:21.766Z",
   "themes": [
     {
       "id": "ano-novo",
@@ -5728,6 +5728,506 @@
           "path": "v1/t/2a6c2889d31f1037.webp",
           "sha256": "21eef6e8fc1e705580f24ab0be6fc138e7c48e8a1990243ebf6e0d5ac03e01fb",
           "bytes": 5338
+        }
+      }
+    },
+    {
+      "id": "816ad6d72d485cfd",
+      "theme": "memes",
+      "name": "Calma aí, paizão!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.750Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/816ad6d72d485cfd.webp",
+          "sha256": "816ad6d72d485cfd3ed23d9d5d956bd9a6f6f91406f758f333e6de149ca5949a",
+          "bytes": 146026
+        },
+        "audio": {
+          "path": "v1/a/816ad6d72d485cfd.ogg",
+          "sha256": "86437deae16c0dd1c01eb51614f3bde45357b8f971c3bd0d445eb804142c4f49",
+          "bytes": 11429
+        },
+        "thumb": {
+          "path": "v1/t/816ad6d72d485cfd.webp",
+          "sha256": "23227bc5bfb342c24ae0d51ca6b5cf596972cb00eb67e5ed794a46f680fd9db8",
+          "bytes": 2132
+        }
+      }
+    },
+    {
+      "id": "e59bfefec3a1919a",
+      "theme": "memes",
+      "name": "O ruim é ter que trabalhar",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.752Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/e59bfefec3a1919a.webp",
+          "sha256": "e59bfefec3a1919ad8d14ac4261dd36eff647fd9564e82a8dc057808ee4fe181",
+          "bytes": 469962
+        },
+        "audio": {
+          "path": "v1/a/e59bfefec3a1919a.ogg",
+          "sha256": "bb6ffecfdc1da1d82bfdc5a9a05dafadc00b259df9730527e76399c8031f2c20",
+          "bytes": 35114
+        },
+        "thumb": {
+          "path": "v1/t/e59bfefec3a1919a.webp",
+          "sha256": "eac46db07007db73374f562714268ca20313d72042135a94393161b819f21c7a",
+          "bytes": 10512
+        }
+      }
+    },
+    {
+      "id": "50733bb5986e156a",
+      "theme": "memes",
+      "name": "Três possibilidades: você roubou!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.753Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/50733bb5986e156a.webp",
+          "sha256": "50733bb5986e156ab616deba70281079ef738c263f5259d7bce995a5789074f9",
+          "bytes": 438456
+        },
+        "audio": {
+          "path": "v1/a/50733bb5986e156a.ogg",
+          "sha256": "08d097123178177bc13eabec110a0aa5c48307f5387a43ae30a9fd9e4d7089c8",
+          "bytes": 57041
+        },
+        "thumb": {
+          "path": "v1/t/50733bb5986e156a.webp",
+          "sha256": "532b58474886fb81974dd503a4afc78f7371db87e9dc0f81b484b12abcc473e6",
+          "bytes": 5878
+        }
+      }
+    },
+    {
+      "id": "28c5550191083047",
+      "theme": "memes",
+      "name": "A gente vai morrer!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.753Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/28c5550191083047.webp",
+          "sha256": "28c55501910830476f086b8e866af9e13008ddd877e5251680d4e66fc9440307",
+          "bytes": 216888
+        },
+        "audio": {
+          "path": "v1/a/28c5550191083047.ogg",
+          "sha256": "d7229a96dc6f243e59975c039c38807b6c413a76e0efaeacbc0919c58f58f3fd",
+          "bytes": 20472
+        },
+        "thumb": {
+          "path": "v1/t/28c5550191083047.webp",
+          "sha256": "1427d3dbda2163f299420a48ac58faf0ebec05d7e0c129bbefb0b0bccbcd8168",
+          "bytes": 3436
+        }
+      }
+    },
+    {
+      "id": "3d94c6187c9212a6",
+      "theme": "memes",
+      "name": "Minha nossa, nossa, nossa!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.754Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/3d94c6187c9212a6.webp",
+          "sha256": "3d94c6187c9212a699190a726c78fe0fc56903dc403a12d2b752532a43b76ff8",
+          "bytes": 342406
+        },
+        "audio": {
+          "path": "v1/a/3d94c6187c9212a6.ogg",
+          "sha256": "8544ef93c4ad43060b266ea9070c1f2fa20a39b87a1a414b8c893e2bed5a0e55",
+          "bytes": 10009
+        },
+        "thumb": {
+          "path": "v1/t/3d94c6187c9212a6.webp",
+          "sha256": "4fdcc3f53c2a6a68d0bd5c770197cf9698e4bbd68d48e10b5174b17884741383",
+          "bytes": 5624
+        }
+      }
+    },
+    {
+      "id": "1abef816b2943f7e",
+      "theme": "memes",
+      "name": "Falei, falei, falei!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.755Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/1abef816b2943f7e.webp",
+          "sha256": "1abef816b2943f7e7598ba39bb64ca10c78272f221287dafd7e4c08e6df6c451",
+          "bytes": 271720
+        },
+        "audio": {
+          "path": "v1/a/1abef816b2943f7e.ogg",
+          "sha256": "fd9efb94ca2330210ee0fd819b9a1b465a907d2b21bbe692469d59a1b4512eb1",
+          "bytes": 45033
+        },
+        "thumb": {
+          "path": "v1/t/1abef816b2943f7e.webp",
+          "sha256": "e6095c3ae34ad588ab0b68e09bc327184ad59eb4ff6f42c108476d86d92b9366",
+          "bytes": 4176
+        }
+      }
+    },
+    {
+      "id": "a9e0f14f6675ce20",
+      "theme": "memes",
+      "name": "Ninguém saiu ferido, mas teve ferido",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.755Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/a9e0f14f6675ce20.webp",
+          "sha256": "a9e0f14f6675ce2050271082ba65a337e408af355dd58a0042eba2d7588b2ac4",
+          "bytes": 484184
+        },
+        "audio": {
+          "path": "v1/a/a9e0f14f6675ce20.ogg",
+          "sha256": "f7a7066735a5952ca3549fe087813d2f83656d285b66a3bc9ca50588c13b4354",
+          "bytes": 17243
+        },
+        "thumb": {
+          "path": "v1/t/a9e0f14f6675ce20.webp",
+          "sha256": "1dded5730c4f5437706db8ae395c74fbc94466841ab2f7826373f28fea65d5d5",
+          "bytes": 5372
+        }
+      }
+    },
+    {
+      "id": "0e6cd858ca183d13",
+      "theme": "memes",
+      "name": "Talvez não funcione com burros",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.756Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/0e6cd858ca183d13.webp",
+          "sha256": "0e6cd858ca183d130cf48f27dbd57dd918ef6db35275a00f0eb7e0360193c715",
+          "bytes": 424004
+        },
+        "audio": {
+          "path": "v1/a/0e6cd858ca183d13.ogg",
+          "sha256": "49a6e33ebe3158a04a9e3b31ad5c30c3db146c954ee61e6bf1d5d39bbca0b99c",
+          "bytes": 22564
+        },
+        "thumb": {
+          "path": "v1/t/0e6cd858ca183d13.webp",
+          "sha256": "1ba22454cea429e40900a855d7d15a07778521ea7f88c027ed1c5cbddc85de92",
+          "bytes": 4730
+        }
+      }
+    },
+    {
+      "id": "08170384d7af0c42",
+      "theme": "memes",
+      "name": "Hora certa: dez e pouco!",
+      "animated": false,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.757Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/08170384d7af0c42.webp",
+          "sha256": "08170384d7af0c4286ea1c2122b93381e1dfdc413ebfaf9d87dc7486fb718b69",
+          "bytes": 78604
+        },
+        "audio": {
+          "path": "v1/a/08170384d7af0c42.ogg",
+          "sha256": "941328d3edbc122b26f663bd143b059f885f7ef42d0dcc0e7cfe0aa86980bf45",
+          "bytes": 46487
+        },
+        "thumb": {
+          "path": "v1/t/08170384d7af0c42.webp",
+          "sha256": "445f2c0b3b0f72c4ef623e7921585eb9e888ddb4fe20abeee9b88fb881890a1d",
+          "bytes": 5218
+        }
+      }
+    },
+    {
+      "id": "61a3fcb785532c76",
+      "theme": "memes",
+      "name": "Mercado Livre!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.757Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/61a3fcb785532c76.webp",
+          "sha256": "61a3fcb785532c76a024615c061744d2fd4aa43e0577f3dcb261da1539bd26ea",
+          "bytes": 360682
+        },
+        "audio": {
+          "path": "v1/a/61a3fcb785532c76.ogg",
+          "sha256": "02f102e6621d385115b70bc6aaaaea56079ae6803e2d1639011a5b051765f3e0",
+          "bytes": 8222
+        },
+        "thumb": {
+          "path": "v1/t/61a3fcb785532c76.webp",
+          "sha256": "9c2f5c9bd83510875cd74114837a4bb4352fe2ea51cbb54621f62faedeee36fd",
+          "bytes": 3970
+        }
+      }
+    },
+    {
+      "id": "15bc8569638eb143",
+      "theme": "memes",
+      "name": "Não pode fazer nada!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.759Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/15bc8569638eb143.webp",
+          "sha256": "15bc8569638eb1430a3aa6f101c3b834a57df0d1230d912a0d83da3b764f72de",
+          "bytes": 423480
+        },
+        "audio": {
+          "path": "v1/a/15bc8569638eb143.ogg",
+          "sha256": "d8bf8d38a4c940df28b7f93404c6a8926c83fdd0aa6ec46361123492b0bbd33e",
+          "bytes": 40085
+        },
+        "thumb": {
+          "path": "v1/t/15bc8569638eb143.webp",
+          "sha256": "1eb5696b0f02c3172dae6241bf774b51e4fc4244577e12440cc83bcb11877be9",
+          "bytes": 5162
+        }
+      }
+    },
+    {
+      "id": "db3f0faf4d43b0db",
+      "theme": "memes",
+      "name": "De marra nós vamos a Acapulco!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.759Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/db3f0faf4d43b0db.webp",
+          "sha256": "db3f0faf4d43b0db0193fd5a20d842e54bf92b1c58ce4ae2b52d4311eb7b3058",
+          "bytes": 388434
+        },
+        "audio": {
+          "path": "v1/a/db3f0faf4d43b0db.ogg",
+          "sha256": "df2c052584c234c7e83fce76c5ef75cd0c0f618a9838d1179347ce3f911b6e4c",
+          "bytes": 37392
+        },
+        "thumb": {
+          "path": "v1/t/db3f0faf4d43b0db.webp",
+          "sha256": "4cb957f7386944a9fc00309d86bac526d37d1a44367decae0bdb000a19bc7271",
+          "bytes": 4308
+        }
+      }
+    },
+    {
+      "id": "9ec6a4e5d856005a",
+      "theme": "memes",
+      "name": "Perdoa o pai!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.760Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/9ec6a4e5d856005a.webp",
+          "sha256": "9ec6a4e5d856005a0ec2a5507545477991d337b6db596f639fc846eedcdfa921",
+          "bytes": 296112
+        },
+        "audio": {
+          "path": "v1/a/9ec6a4e5d856005a.ogg",
+          "sha256": "c3de0e37285e25b9808123d551a17bd0c012a2a701d9af5dae43f2fad5ced957",
+          "bytes": 22742
+        },
+        "thumb": {
+          "path": "v1/t/9ec6a4e5d856005a.webp",
+          "sha256": "de5f51902078e0fc132f5463a8f326e13fbc791244b85aae479911ad69a7e41b",
+          "bytes": 5034
+        }
+      }
+    },
+    {
+      "id": "aba4aadce12837ed",
+      "theme": "memes",
+      "name": "Não. Como é que é?!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.762Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/aba4aadce12837ed.webp",
+          "sha256": "aba4aadce12837ed846929676541c268b7285cb46a79cafb7a580f053b7c0519",
+          "bytes": 437538
+        },
+        "audio": {
+          "path": "v1/a/aba4aadce12837ed.ogg",
+          "sha256": "0870762ea78612a4ebcb0c6dc6f52d6c20b398bdd30a151c3ba9d0a3af34d23b",
+          "bytes": 38028
+        },
+        "thumb": {
+          "path": "v1/t/aba4aadce12837ed.webp",
+          "sha256": "c3116cf6b3082b30d84b1881977628f1a0a2326db294f129d41575f203ec26df",
+          "bytes": 5270
+        }
+      }
+    },
+    {
+      "id": "847bd0d2da27024a",
+      "theme": "memes",
+      "name": "Você fala demais, gurizão!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.762Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/847bd0d2da27024a.webp",
+          "sha256": "847bd0d2da27024a763de4fefa10d1417b0fd0cbaf29fa583f76e9049f068230",
+          "bytes": 393452
+        },
+        "audio": {
+          "path": "v1/a/847bd0d2da27024a.ogg",
+          "sha256": "d7c2830cf8c1b31d4d379fc2c396ba3673d5cb3a6a5848b2dfb341b2acf7d6be",
+          "bytes": 27127
+        },
+        "thumb": {
+          "path": "v1/t/847bd0d2da27024a.webp",
+          "sha256": "ec277ec8edce589bb67e492030c06126ff29d4a23ed5cfe2941f5120fe4b2b53",
+          "bytes": 806
+        }
+      }
+    },
+    {
+      "id": "f9d0768b374a339a",
+      "theme": "memes",
+      "name": "Ai, que nojo!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.763Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/f9d0768b374a339a.webp",
+          "sha256": "f9d0768b374a339a6cd2594b3e7a28ea9a1854066ff2f0e0a212fbead1c28584",
+          "bytes": 463338
+        },
+        "audio": {
+          "path": "v1/a/f9d0768b374a339a.ogg",
+          "sha256": "f0ff0e19922994925558b6e2e99eb99a830451bcbc9828873f5f6a62e88e476a",
+          "bytes": 10559
+        },
+        "thumb": {
+          "path": "v1/t/f9d0768b374a339a.webp",
+          "sha256": "ef9eb4374bcd5bfa27bb1c7cc4275ac2de0feaeee8a79184a03152435200bf7e",
+          "bytes": 7978
+        }
+      }
+    },
+    {
+      "id": "c1c5a5bf53bc04be",
+      "theme": "memes",
+      "name": "Maior arrependimento! Eu avisei!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.764Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/c1c5a5bf53bc04be.webp",
+          "sha256": "c1c5a5bf53bc04bea5c264fbc98d26bb730f74ed7e801510f224d392f2de8d9d",
+          "bytes": 421500
+        },
+        "audio": {
+          "path": "v1/a/c1c5a5bf53bc04be.ogg",
+          "sha256": "4c83f4b3167d6c1bede596725c6938d6f5354c66e5fc5fef2f35c382d23adb0a",
+          "bytes": 33677
+        },
+        "thumb": {
+          "path": "v1/t/c1c5a5bf53bc04be.webp",
+          "sha256": "b6f363e84c42f7b168c97dc89c5993f281104454e6714ffea86b0e4c1f966acc",
+          "bytes": 4980
+        }
+      }
+    },
+    {
+      "id": "3c263c1a151b0b5b",
+      "theme": "memes",
+      "name": "Tá me chamando de otário?",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.765Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/3c263c1a151b0b5b.webp",
+          "sha256": "3c263c1a151b0b5b7f8719eb14cf0aba31f575edd16cba6afad923c188b54a4f",
+          "bytes": 485570
+        },
+        "audio": {
+          "path": "v1/a/3c263c1a151b0b5b.ogg",
+          "sha256": "08ec81f80e8897c05f78c654a0a9b601d92dd8afbecebfa915a1de6b6fd68d17",
+          "bytes": 54613
+        },
+        "thumb": {
+          "path": "v1/t/3c263c1a151b0b5b.webp",
+          "sha256": "e5431c426d7c40a8ce7eff002e9fad7702c36c08677863f488cefb077b571fd8",
+          "bytes": 2832
+        }
+      }
+    },
+    {
+      "id": "5be7d4b37a5f40ac",
+      "theme": "memes",
+      "name": "Tenho cara de inteligente?",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.766Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/5be7d4b37a5f40ac.webp",
+          "sha256": "5be7d4b37a5f40acedeaa2e86f36ccad6c9271aa23ebaafa90fa145b3920d825",
+          "bytes": 185360
+        },
+        "audio": {
+          "path": "v1/a/5be7d4b37a5f40ac.ogg",
+          "sha256": "98da45d32e6dc0dbcc585dff3aa17442d3faac9478a5baf786d4624d7c265746",
+          "bytes": 21411
+        },
+        "thumb": {
+          "path": "v1/t/5be7d4b37a5f40ac.webp",
+          "sha256": "590b00f3b0be3141d585b12bc952189c577dd095539f9d8c6510abdcd79a0542",
+          "bytes": 1296
+        }
+      }
+    },
+    {
+      "id": "bf0fdf4b3209992e",
+      "theme": "memes",
+      "name": "Você é um fracassado!",
+      "animated": true,
+      "hasSound": true,
+      "publishedAt": "2027-01-02T03:59:21.766Z",
+      "files": {
+        "sticker": {
+          "path": "v1/s/bf0fdf4b3209992e.webp",
+          "sha256": "bf0fdf4b3209992e95c70e283ddba390c4e77c82aa3423a3149e247e36620778",
+          "bytes": 320066
+        },
+        "audio": {
+          "path": "v1/a/bf0fdf4b3209992e.ogg",
+          "sha256": "2ebd158f45669ed06f0c2d80845b6f6f307ae48653b4db6a41222c54e1f10196",
+          "bytes": 22968
+        },
+        "thumb": {
+          "path": "v1/t/bf0fdf4b3209992e.webp",
+          "sha256": "daebbb72c6dfed3e1062a6387b3115a9c3e5ae2c1b68b4602760c52bce74499c",
+          "bytes": 4784
         }
       }
     }
